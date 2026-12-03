@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# kimisc 1.0.1.9028 (2026-12-03)
+
+## Chore
+
+- Auto-update from GitHub Actions (#101).
+
+
 # kimisc 1.0.1.9027 (2026-11-27)
 
 ## Chore
