@@ -1,5 +1,76 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# kimisc 1.0.1.9028 (2026-12-03)
+
+## Chore
+
+- Auto-update from GitHub Actions (#101).
+
+
+# kimisc 1.0.1.9027 (2026-11-27)
+
+## Chore
+
+- Tidy DESCRIPTION with usethis::use_tidy_description() (#99).
+
+## Continuous integration
+
+- Sync the workflows with cynkra/cynkratemplate (#98).
+
+
+# kimisc 1.0.1.9026 (2026-11-27)
+
+## Continuous integration
+
+- Sync the workflows with cynkra/cynkratemplate (#96).
+
+
+# kimisc 1.0.1.9025 (2026-10-10)
+
+## Chore
+
+- Auto-update from GitHub Actions (#94).
+
+
+# kimisc 1.0.1.9024 (2026-09-27)
+
+## Continuous integration
+
+- Run coverage checks after pkgdown push.
+
+## Uncategorized
+
+- Feat(ci): Render `README.md` and `index.md` in CI (cynkra/cynkratemplate#118).
+
+
+# kimisc 1.0.1.9023 (2026-09-26)
+
+- Refactor(ci): Serve the revdep scripts with the actions instead of copying them (cynkra/cynkratemplate#149).
+
+- Feat(ci): Run R-hub checks on every `cran-*` push, through `rhub-setup` and `rhub-check` actions (cynkra/cynkratemplate#145).
+
+- Feat(ci): Report coverage on pull requests from this repository (cynkra/cynkratemplate#146).
+
+- Ci: Bound every job with `timeout-minutes` (cynkra/cynkratemplate#144).
+
+- Fix(revdep2): Let a slice with no packages check nothing instead of failing (cynkra/cynkratemplate#150).
+
+- Feat: Build a binary package in every check job and share it as an artifact (cynkra/cynkratemplate#141).
+
+- Fix(ci): Collect the fleet's workflow fixes after the move to central actions (cynkra/cynkratemplate#139).
+
+
+# kimisc 1.0.1.9022 (2026-09-26)
+
+## Documentation
+
+- Break lines at meaning boundaries (#86).
+
+- Point the coverage link at the default branch (#85).
+
+- Harmonize README and pkgdown front page rendering (#83).
+
+
 # kimisc 1.0.1.9021 (2026-09-13)
 
 ## Chore
@@ -262,8 +333,7 @@
 - Relicense as MIT (#14, #16).
 
 
-kimisc 0.4 (2017-12-17)
-===
+# kimisc 0.4 (2017-12-17)
 
 - Deprecate functions with better alternatives found elsewhere:
     - `coalesce.na()`: `dplyr::coalesce()`
@@ -278,8 +348,7 @@ kimisc 0.4 (2017-12-17)
 - Remove call to `test_examples()` in tests (#12, @jimhester).
 
 
-Version 0.3 (2016-02-12)
-===
+# kimisc 0.3 (2016-02-12)
 
 - New `cut_format()` with ability to tweak label formatting, and more sensible defaults (#9).
     - With examples.
@@ -294,15 +363,13 @@ Version 0.3 (2016-02-12)
 - Fix CRAN checks.
 
 
-Version 0.2-1 (2014-04-02)
-===
+# kimisc 0.2-1 (2014-04-02)
 
 - Function `ofactor` now uses `...` instead of explicit argument list (making it
   compatible to R 2.15.3 and future versions of R), and accepts `levels`
   argument (works like `factor` then)
 
-Version 0.2 (2014-03-20)
-===
+# kimisc 0.2 (2014-03-20)
 
 - Cleanup for CRAN release
 
