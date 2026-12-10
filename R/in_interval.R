@@ -67,7 +67,7 @@ in_interval_lo <- function(x, lo, hi) !nin_interval_lo(x, lo, hi)
 #' @name in.interval.lo-deprecated
 #' @keywords internal
 in.interval.lo <- function(x, lo, hi) {
-  deprecate("in_interval_lo")
+  deprecate("in_interval_lo", old = "in.interval.lo")
   in_interval_lo(x, lo, hi)
 }
 
@@ -80,7 +80,7 @@ in.interval.lo <- function(x, lo, hi) {
 #' @name in.interval.ro-deprecated
 #' @keywords internal
 in.interval.ro <- function(x, lo, hi) {
-  deprecate("in_interval_ro")
+  deprecate("in_interval_ro", old = "in.interval.ro")
   in_interval_ro(x, lo, hi)
 }
 
@@ -93,7 +93,7 @@ in.interval.ro <- function(x, lo, hi) {
 #' @name nin.interval.lo-deprecated
 #' @keywords internal
 nin.interval.lo <- function(x, lo, hi) {
-  deprecate("nin_interval_lo")
+  deprecate("nin_interval_lo", old = "nin.interval.lo")
   nin_interval_lo(x, lo, hi)
 }
 
@@ -106,6 +106,6 @@ nin.interval.lo <- function(x, lo, hi) {
 #' @name nin.interval.ro-deprecated
 #' @keywords internal
 nin.interval.ro <- function(x, lo, hi) {
-  deprecate("nin_interval_ro")
+  deprecate("nin_interval_ro", old = "nin.interval.ro")
   nin_interval_ro(x, lo, hi)
 }
