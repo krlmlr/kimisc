@@ -4,8 +4,7 @@
 
 ## Features
 
-- New `in_interval_lo()`, `in_interval_ro()`, `nin_interval_lo()` and `nin_interval_ro()` test whether values lie inside or outside of a half-open interval.
-  They behave like the dotted variants, which they replace (#111).
+- New `in_interval_lo()`, `in_interval_ro()`, `nin_interval_lo()` and `nin_interval_ro()` test whether values lie inside or outside of a half-open interval, replacing the dotted variants (#111).
 
   ```r
   in_interval_lo(c(0, 0.5, 1), 0, 1)
@@ -16,7 +15,6 @@
 
 ## Deprecations
 
-- `in.interval.lo()`, `in.interval.ro()`, `nin.interval.lo()` and `nin.interval.ro()` are deprecated in favor of `in_interval_lo()`, `in_interval_ro()`, `nin_interval_lo()` and `nin_interval_ro()` (#111).
 - `export()` and `export.list()` are deprecated in favor of `rlang::env_bind()` and `list2env()` (#113).
 - Deprecated functions name current replacements, in their message and at the top of their help page:
   `vswitch()` points to `dplyr::recode_values()`, `tll()` to `purrr::list_transpose()`, `sample.rows()` to `dplyr::slice_sample()`, and `seconds.to.hms()` to `format(hms::hms(floor(x)))` (#109).
