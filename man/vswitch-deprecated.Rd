@@ -27,6 +27,10 @@ The function \code{vswitch} is a vectorized version of \code{\link[base:switch]{
 \details{
 Only the \code{EXPR} argument is treated as a vector.
 In particular, if any of the alternatives (or the default alternative) is a vector, the result will be a list of vectors.
+
+This function is deprecated.
+Use \code{\link[dplyr:recode_values]{dplyr::recode_values()}} to map values to new values,
+or \code{\link[dplyr:replace_values]{dplyr::replace_values()}} to replace only some of the values.
 }
 \seealso{
 Other deprecated functions:

@@ -31,3 +31,7 @@ test_that("factor", {
 test_that("logical", {
   expect_error(vswitch(TRUE, "EXPR"))
 })
+
+test_that("error message names the replacement", {
+  expect_error(vswitch(LETTERS, A = 1), "dplyr::recode_values()", fixed = TRUE)
+})
