@@ -1,8 +1,8 @@
 #' @title Transposes a list of lists
-#' @description The argument is assumed to be a list of \eqn{n} (named) lists with length \eqn{m} each.
+#' @description `tll()` is deprecated, use `purrr::list_transpose()` instead.
+#'   Call it as `purrr::list_transpose(l, simplify = FALSE)` to obtain the same list-of-lists result.
+#'   The argument is assumed to be a list of \eqn{n} (named) lists with length \eqn{m} each.
 #'   It is converted to a (named) list of \eqn{m} elements with length \eqn{n} each.
-#'   This function is deprecated.
-#'   Use `purrr::list_transpose(l, simplify = FALSE)` to obtain the same list-of-lists result.
 #' @param l List of lists, possibly named.
 #' @return A list of lists corresponding to a transposition of the argument.
 #' @seealso [base::t()]
@@ -15,7 +15,7 @@
 #' @name tll-deprecated
 #' @keywords internal
 tll <- function(l) {
-  deprecate("purrr::list_transpose")
+  deprecate("purrr::list_transpose", old = "tll")
   if (length(l) == 0) {
     return(list())
   }

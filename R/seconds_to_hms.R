@@ -1,10 +1,9 @@
 #' @title Converts a time value given as number of seconds since midnight to the H:M:S format
-#' @description This function is very similar to `strftime` with the \code{\%X} conversion specification.
+#' @description `seconds.to.hms()` is deprecated, use `format(hms::hms(floor(x)))` instead.
+#'   This function is very similar to `strftime` with the \code{\%X} conversion specification.
 #'   Hour values larger than 24 are permitted.
 #'   Fractions will be rounded down to the next integer.
 #'   Non-numeric values are coerced to `NA` with a warning.
-#'   This function is deprecated.
-#'   Use `format(hms::hms(floor(x)))` for a similar result.
 #' @param x A (vector of) numbers.
 #' @return A (vector of) character values of the same length as `x`.
 #' @seealso [base::strftime()]
@@ -17,7 +16,7 @@
 #' @name seconds.to.hms-deprecated
 #' @keywords internal
 seconds.to.hms <- function(x) {
-  deprecate("format(hms::hms(floor(x)))")
+  deprecate("format(hms::hms(floor(x)))", old = "seconds.to.hms")
   if (!is.integer(x)) {
     x <- as.integer(floor(as.numeric(x)))
   }

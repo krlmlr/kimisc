@@ -16,6 +16,7 @@ coalesce.na(x, ...)
 A vector of the same length as \code{x}.
 }
 \description{
+\code{coalesce.na()} is deprecated, use \code{dplyr::coalesce()} instead.
 This (vectorized) function returns the first non-\code{NA} argument, similar to the SQL function \code{COALESCE}.
 If a vector or matrix is passed as first argument,
 the remaining arguments are recycled to generate a vector/matrix of the same dimension,
