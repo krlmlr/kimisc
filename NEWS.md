@@ -1,6 +1,6 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
-# kimisc 1.1.0
+# kimisc 1.1.0 (2026-12-11)
 
 ## Features
 
