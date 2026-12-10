@@ -1,5 +1,6 @@
 #' @title Smart named list
-#' @description This function is a wrapper around [list()]
+#' @description `nlist()` is deprecated, use `tibble::lst()` instead.
+#'   This function is a wrapper around [list()]
 #'   that assigns names to unnamed arguments based on the unevaluated expression used in the call.
 #' @param ... List items, possibly named
 #' @return A named list.
@@ -17,12 +18,13 @@
 #' @name nlist-deprecated
 #' @keywords internal
 nlist <- function(...) {
-  deprecate("tibble::lst")
+  deprecate("tibble::lst", old = "nlist")
   .nworker(list(...), substitute(list(...))[-1])
 }
 
 #' @title Smart named vector
-#' @description This function is a wrapper around [c()]
+#' @description `nc()` is deprecated, use `tibble::lst()` instead.
+#'   This function is a wrapper around [c()]
 #'   that assigns names to unnamed arguments based on the unevaluated expression used in the call.
 #' @param ... Vector elements, possibly named
 #' @return A named vector.
@@ -40,7 +42,7 @@ nlist <- function(...) {
 #' @name nc-deprecated
 #' @keywords internal
 nc <- function(...) {
-  deprecate("tibble::lst")
+  deprecate("tibble::lst", old = "nc")
   .nworker(c(...), substitute(list(...))[-1])
 }
 

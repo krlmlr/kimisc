@@ -14,6 +14,7 @@ nlist(...)
 A named list.
 }
 \description{
+\code{nlist()} is deprecated, use \code{tibble::lst()} instead.
 This function is a wrapper around \code{\link[=list]{list()}}
 that assigns names to unnamed arguments based on the unevaluated expression used in the call.
 }

@@ -14,6 +14,7 @@ nc(...)
 A named vector.
 }
 \description{
+\code{nc()} is deprecated, use \code{tibble::lst()} instead.
 This function is a wrapper around \code{\link[=c]{c()}}
 that assigns names to unnamed arguments based on the unevaluated expression used in the call.
 }

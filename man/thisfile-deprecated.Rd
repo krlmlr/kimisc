@@ -23,6 +23,11 @@ thisfile_knit()
 The path of the currently running script, NULL if it cannot be determined.
 }
 \description{
+\code{thisfile()} is deprecated, use \code{whereami::thisfile()} instead.
+\code{thisfile_source()} is deprecated, use \code{whereami::thisfile_source()} instead.
+\code{thisfile_r()} is deprecated, use \code{whereami::thisfile_r()} instead.
+\code{thisfile_rscript()} is deprecated, use \code{whereami::thisfile_rscript()} instead.
+\code{thisfile_knit()} is deprecated, use \code{whereami::thisfile_knit()} instead.
 \R does not store nor export the path of the currently running script.
 This is an attempt to circumvent this limitation by applying heuristics
 (such as call stack and argument inspection) that work in many cases.

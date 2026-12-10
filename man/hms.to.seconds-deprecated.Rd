@@ -14,6 +14,7 @@ hms.to.seconds(x)
 A (vector of) integer values of the same length as \code{x}.
 }
 \description{
+\code{hms.to.seconds()} is deprecated, use \code{hms::parse_hms()} instead.
 This function is very similar to \code{strptime} with the \code{\%X} conversion specification.
 Anything with three numbers between two colons is interpreted as a time,
 no consistency check is performed on the actual hour, minute and second values.
