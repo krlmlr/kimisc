@@ -14,6 +14,7 @@ seconds.to.hms(x)
 A (vector of) character values of the same length as \code{x}.
 }
 \description{
+\code{seconds.to.hms()} is deprecated, use \code{format(hms::hms(floor(x)))} instead.
 This function is very similar to \code{strftime} with the \code{\%X} conversion specification.
 Hour values larger than 24 are permitted.
 Fractions will be rounded down to the next integer.

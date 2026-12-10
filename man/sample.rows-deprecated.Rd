@@ -20,6 +20,8 @@ sample.rows(x, size, replace = FALSE, prob = NULL)
 A data frame of the same shape as \code{x}.
 }
 \description{
+\code{sample.rows()} is deprecated, use \code{dplyr::slice_sample()} instead.
+Pass \code{n = size} and use \code{weight_by} in place of \code{prob}.
 This function takes a sample of the specified size from the rows of \code{x} using either with or without replacement.
 }
 \details{

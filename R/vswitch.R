@@ -1,5 +1,7 @@
 #' Vectorized switch
 #'
+#' `vswitch()` is deprecated, use `dplyr::recode_values()` instead.
+#' Use `dplyr::replace_values()` to replace only some of the values.
 #' The function `vswitch` is a vectorized version of [base::switch()] optimized for performance.
 #'
 #' Only the `EXPR` argument is treated as a vector.
@@ -15,7 +17,7 @@
 #' @name vswitch-deprecated
 #' @keywords internal
 vswitch <- function(EXPR, ...) {
-  deprecate("dplyr::recode")
+  deprecate("dplyr::recode_values", old = "vswitch")
   UseMethod("vswitch", EXPR)
 }
 
@@ -26,5 +28,5 @@ vswitch.default <- function(EXPR, ...) {
 
 #' @export
 vswitch.character <- function(EXPR, ...) {
-  stop("`vswitch()` is deprecated, use `dplyr::recode()` instead.")
+  stop("`vswitch()` is deprecated, use `dplyr::recode_values()` instead.")
 }

@@ -22,6 +22,8 @@ or \code{NA} whenever no element is selected.
 Contrary to \code{\link[base:switch]{base::switch()}} the result is always visible.
 }
 \description{
+\code{vswitch()} is deprecated, use \code{dplyr::recode_values()} instead.
+Use \code{dplyr::replace_values()} to replace only some of the values.
 The function \code{vswitch} is a vectorized version of \code{\link[base:switch]{base::switch()}} optimized for performance.
 }
 \details{

@@ -1,5 +1,6 @@
 #' @title Order-preserving factors
-#' @description The function `ofactor()` is a convenience wrapper for [factor()]
+#' @description `ofactor()` is deprecated, use `forcats::fct_inorder()` instead.
+#'   The function `ofactor()` is a convenience wrapper for [factor()]
 #'   that orders the levels as they appear in the data if the `levels` argument is not specified.
 #' @param x A vector of data, usually taking a small number of distinct values.
 #' @param ... Other arguments passed on to [base::factor()].
@@ -14,7 +15,7 @@
 #' @name ofactor-deprecated
 #' @keywords internal
 ofactor <- function(x = character(), ...) {
-  deprecate("forcats::fct_inorder")
+  deprecate("forcats::fct_inorder", old = "ofactor")
   x <- as.character(x)
   args <- list(...)
   if (!("levels" %in% names(args))) {

@@ -14,6 +14,8 @@ tll(l)
 A list of lists corresponding to a transposition of the argument.
 }
 \description{
+\code{tll()} is deprecated, use \code{purrr::list_transpose()} instead.
+Call it as \code{purrr::list_transpose(l, simplify = FALSE)} to obtain the same list-of-lists result.
 The argument is assumed to be a list of \eqn{n} (named) lists with length \eqn{m} each.
 It is converted to a (named) list of \eqn{m} elements with length \eqn{n} each.
 }

@@ -7,5 +7,8 @@ NULL
 
 #' @importFrom memoise memoise
 deprecate <- memoise(function(new, old = as.character(sys.call(sys.parent()))[1L]) {
-  message("`", old, "()` is deprecated, use `", new, "()` instead.")
+  if (!grepl("(", new, fixed = TRUE)) {
+    new <- paste0(new, "()")
+  }
+  message("`", old, "()` is deprecated, use `", new, "` instead.")
 })
