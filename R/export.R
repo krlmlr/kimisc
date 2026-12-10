@@ -1,6 +1,6 @@
 #' @title Deprecated: `export.list()`
 #' @description `export.list()` is deprecated, use `list2env(arg.list, envir = target.env)` instead.
-#'   (Or call [assign()] for each item.)
+#'   Rename the list with [stats::setNames()] first where `arg.names` was used, or call [assign()] for each item.
 #'   This function is a wrapper around [assign()] that
 #'   exports the contents of a named list to an environment.
 #'   The variable names in the target environment are constructed from the names of the list items
@@ -24,7 +24,7 @@
 #' @references [https://stackoverflow.com/a/17484932/946850]()
 export.list <- function(arg.list, arg.names = names(arg.list),
                         target.env = .GlobalEnv) { # nolint
-  deprecate("list2env(arg.list, envir = target.env)")
+  deprecate("list2env(arg.list, envir = target.env)", old = "export.list")
   export_impl(arg.list, arg.names, target.env)
 }
 
@@ -52,9 +52,10 @@ export.list <- function(arg.list, arg.names = names(arg.list),
 #' @references [https://stackoverflow.com/a/17484932/946850]()
 export <- function(...,
                    target.env = .GlobalEnv) { # nolint
-  deprecate("rlang::env_bind(target.env, a = a, b = b)")
+  deprecate("rlang::env_bind(target.env, a = a, b = b)", old = "export")
   arg.list <- list(...)
-  arg.names <- vapply(as.list(substitute(list(...)))[-1], function(e) paste(deparse(e), collapse = ""), "")
+  # As before, an argument that does not deparse to a single line is an error.
+  arg.names <- vapply(match.call(expand.dots = FALSE)$..., deparse, character(1))
   export_impl(arg.list, arg.names, target.env)
 }
 

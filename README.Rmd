@@ -34,7 +34,7 @@ kimisc aims to:
   That is the whole organizing principle: these functions share an author, not a subject.
 - Keep what is still its own, as the package description says:
   pretty interval labels with `cut_format()`, generalized lagged differences with `gdiff()`,
-  containment tests such as `in_interval_lo()` and friends.
+  containment tests such as `in_interval_lo()`.
 - Send users on where another package has since covered the ground:
   a deprecated function names its replacement when called, and `?kimisc-deprecated` lists them all.
 - Stay cheap to depend on and steady for code that already uses it:

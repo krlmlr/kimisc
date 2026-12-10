@@ -21,7 +21,7 @@ Invisible \code{NULL}.
 }
 \description{
 \code{export.list()} is deprecated, use \code{list2env(arg.list, envir = target.env)} instead.
-(Or call \code{\link[=assign]{assign()}} for each item.)
+Rename the list with \code{\link[stats:setNames]{stats::setNames()}} first where \code{arg.names} was used, or call \code{\link[=assign]{assign()}} for each item.
 This function is a wrapper around \code{\link[=assign]{assign()}} that
 exports the contents of a named list to an environment.
 The variable names in the target environment are constructed from the names of the list items

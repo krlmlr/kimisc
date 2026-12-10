@@ -38,3 +38,18 @@ test_that("export() prints only its own deprecation message", {
     "`export()` is deprecated, use `rlang::env_bind(target.env, a = a, b = b)` instead.\n"
   )
 })
+
+test_that("export() fails for an argument that does not deparse to one line", {
+  memoise::forget(deprecate)
+  env <- new.env()
+  expect_error(
+    suppressMessages(export(
+      function(x) {
+        x + 1
+        x + 2
+      },
+      target.env = env
+    ))
+  )
+  expect_identical(ls(env, all.names = TRUE), character())
+})
