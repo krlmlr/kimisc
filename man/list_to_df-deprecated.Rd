@@ -19,6 +19,8 @@ If the list is not named, the natural sequence will be used as item names.
 Other deprecated functions:
 \code{\link{coalesce.na-deprecated}},
 \code{\link{df_to_list-deprecated}},
+\code{\link{export-deprecated}},
+\code{\link{export.list-deprecated}},
 \code{\link{hms.to.seconds-deprecated}},
 \code{\link{in.interval.lo-deprecated}},
 \code{\link{in.interval.ro-deprecated}},

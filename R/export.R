@@ -1,5 +1,7 @@
-#' @title Exports to an environment
-#' @description This function is a wrapper around [assign()] that
+#' @title Deprecated: `export.list()`
+#' @description `export.list()` is deprecated, use `list2env(arg.list, envir = target.env)` instead.
+#'   (Or call [assign()] for each item.)
+#'   This function is a wrapper around [assign()] that
 #'   exports the contents of a named list to an environment.
 #'   The variable names in the target environment are constructed from the names of the list items
 #'   or taken from a separate argument.
@@ -9,30 +11,32 @@
 #' @param target.env The target environment.
 #'   Use the global environment by default.
 #' @return Invisible `NULL`.
-#' @seealso [export()], [assign()]
+#' @seealso [list2env()], [assign()]
 #' @examples
 #' export.list(list(newly.created.var = 5))
 #' newly.created.var
 #' rm(newly.created.var)
 #' @export
+#' @family deprecated functions
+#' @name export.list-deprecated
+#' @keywords internal
 #' @author Roland
 #' @references [https://stackoverflow.com/a/17484932/946850]()
 export.list <- function(arg.list, arg.names = names(arg.list),
                         target.env = .GlobalEnv) { # nolint
-  stopifnot(length(arg.list) == length(arg.names))
-  for (i in seq_along(arg.names)) {
-    assign(arg.names[i], arg.list[[i]], target.env)
-  }
-  invisible(NULL)
+  deprecate("list2env(arg.list, envir = target.env)")
+  export_impl(arg.list, arg.names, target.env)
 }
 
-#' @title Exports to an environment
-#' @description This function is a wrapper around [export.list()] that exports variables by their name to another environment.
+#' @title Deprecated: `export()`
+#' @description `export()` is deprecated, use `rlang::env_bind(target.env, a = a, b = b)` instead.
+#'   (Or call [assign()] or [list2env()].)
+#'   This function exports variables by their name to another environment.
 #' @param ... variables to be exported.
 #' @param target.env The target environment.
 #'   Use the global environment by default.
 #' @return Invisible `NULL`.
-#' @seealso [export.list()], [assign()]
+#' @seealso [list2env()], [assign()]
 #' @examples
 #' local({
 #'   newly.created.var <- 5
@@ -41,11 +45,23 @@ export.list <- function(arg.list, arg.names = names(arg.list),
 #' newly.created.var
 #' rm(newly.created.var)
 #' @export
+#' @family deprecated functions
+#' @name export-deprecated
+#' @keywords internal
 #' @author Roland
 #' @references [https://stackoverflow.com/a/17484932/946850]()
 export <- function(...,
                    target.env = .GlobalEnv) { # nolint
+  deprecate("rlang::env_bind(target.env, a = a, b = b)")
   arg.list <- list(...)
-  arg.names <- sapply(match.call()[-1], deparse)
-  export.list(arg.list, arg.names, target.env)
+  arg.names <- vapply(as.list(substitute(list(...)))[-1], function(e) paste(deparse(e), collapse = ""), "")
+  export_impl(arg.list, arg.names, target.env)
+}
+
+export_impl <- function(arg.list, arg.names, target.env) {
+  stopifnot(length(arg.list) == length(arg.names))
+  for (i in seq_along(arg.names)) {
+    assign(arg.names[i], arg.list[[i]], target.env)
+  }
+  invisible(NULL)
 }
