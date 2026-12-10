@@ -11,6 +11,7 @@ df_to_list(df_for_list)
 \item{df_for_list}{The data frame to be converted to a list}
 }
 \description{
+\code{df_to_list()} is deprecated, use \code{tibble::deframe()} instead.
 This function converts a data frame back to a list.
 It is the reverse operation to \code{\link[=list_to_df]{list_to_df()}}.
 }

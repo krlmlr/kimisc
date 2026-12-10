@@ -3,7 +3,7 @@
 \name{in.interval.lo-deprecated}
 \alias{in.interval.lo-deprecated}
 \alias{in.interval.lo}
-\title{Deprecated: \code{in.interval.lo()}}
+\title{Checks if values are contained in an interval (open on the left)}
 \usage{
 in.interval.lo(x, lo, hi)
 }

@@ -1,5 +1,6 @@
 #' @title Replaces NA values
-#' @description This (vectorized) function returns the first non-`NA` argument, similar to the SQL function `COALESCE`.
+#' @description `coalesce.na()` is deprecated, use `dplyr::coalesce()` instead.
+#'   This (vectorized) function returns the first non-`NA` argument, similar to the SQL function `COALESCE`.
 #'   If a vector or matrix is passed as first argument,
 #'   the remaining arguments are recycled to generate a vector/matrix of the same dimension,
 #'   and coalescing is done element by element.
@@ -17,7 +18,7 @@
 #' @name coalesce.na-deprecated
 #' @keywords internal
 coalesce.na <- function(x, ...) {
-  deprecate("dplyr::coalesce")
+  deprecate("dplyr::coalesce", old = "coalesce.na")
   x.len <- length(x)
   ly <- list(...)
   for (y in ly) {

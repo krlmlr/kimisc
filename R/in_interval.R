@@ -58,7 +58,7 @@ nin_interval_lo <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = TRUE
 #' @export
 in_interval_lo <- function(x, lo, hi) !nin_interval_lo(x, lo, hi)
 
-#' @title Deprecated: `in.interval.lo()`
+#' @title Checks if values are contained in an interval (open on the left)
 #' @description `in.interval.lo()` is deprecated, use [in_interval_lo()] instead.
 #' @inheritParams in_interval_lo
 #' @return See [in_interval_lo()].
@@ -71,7 +71,7 @@ in.interval.lo <- function(x, lo, hi) {
   in_interval_lo(x, lo, hi)
 }
 
-#' @title Deprecated: `in.interval.ro()`
+#' @title Checks if values are contained in an interval (open on the right)
 #' @description `in.interval.ro()` is deprecated, use [in_interval_ro()] instead.
 #' @inheritParams in_interval_ro
 #' @return See [in_interval_ro()].
@@ -84,7 +84,7 @@ in.interval.ro <- function(x, lo, hi) {
   in_interval_ro(x, lo, hi)
 }
 
-#' @title Deprecated: `nin.interval.lo()`
+#' @title Checks if values are outside of an interval (open on the left)
 #' @description `nin.interval.lo()` is deprecated, use [nin_interval_lo()] instead.
 #' @inheritParams nin_interval_lo
 #' @return See [nin_interval_lo()].
@@ -97,7 +97,7 @@ nin.interval.lo <- function(x, lo, hi) {
   nin_interval_lo(x, lo, hi)
 }
 
-#' @title Deprecated: `nin.interval.ro()`
+#' @title Checks if values are outside of an interval (open on the right)
 #' @description `nin.interval.ro()` is deprecated, use [nin_interval_ro()] instead.
 #' @inheritParams nin_interval_ro
 #' @return See [nin_interval_ro()].

@@ -17,6 +17,7 @@ A factor.
 See \code{\link[base:factor]{base::factor()}} for details.
 }
 \description{
+\code{ofactor()} is deprecated, use \code{forcats::fct_inorder()} instead.
 The function \code{ofactor()} is a convenience wrapper for \code{\link[=factor]{factor()}}
 that orders the levels as they appear in the data if the \code{levels} argument is not specified.
 }

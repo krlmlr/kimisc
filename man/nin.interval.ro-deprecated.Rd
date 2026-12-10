@@ -3,7 +3,7 @@
 \name{nin.interval.ro-deprecated}
 \alias{nin.interval.ro-deprecated}
 \alias{nin.interval.ro}
-\title{Deprecated: \code{nin.interval.ro()}}
+\title{Checks if values are outside of an interval (open on the right)}
 \usage{
 nin.interval.ro(x, lo, hi)
 }
