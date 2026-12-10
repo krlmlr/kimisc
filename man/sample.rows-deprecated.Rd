@@ -21,6 +21,8 @@ A data frame of the same shape as \code{x}.
 }
 \description{
 This function takes a sample of the specified size from the rows of \code{x} using either with or without replacement.
+This function is deprecated.
+Use \code{\link[dplyr:slice_sample]{dplyr::slice_sample()}} with \code{n = size} instead.
 }
 \details{
 This function internally calls \code{\link[=sample.int]{sample.int()}}.

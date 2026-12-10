@@ -1,5 +1,7 @@
 #' @title Random Samples and Permutations for Data Frames
 #' @description This function takes a sample of the specified size from the rows of `x` using either with or without replacement.
+#'   This function is deprecated.
+#'   Use [dplyr::slice_sample()] with `n = size` instead.
 #' @param x A data frame.
 #' @param size A non-negative integer giving the number of items to choose.
 #' @param replace Should sampling be with replacement?
@@ -18,7 +20,7 @@
 #' @name sample.rows-deprecated
 #' @keywords internal
 sample.rows <- function(x, size, replace = FALSE, prob = NULL) {
-  deprecate("dplyr::sample_n")
+  deprecate("dplyr::slice_sample")
   stopifnot(is.data.frame(x))
   x.indexes <- sample.int(nrow(x), size, replace, prob)
   x[x.indexes, ]

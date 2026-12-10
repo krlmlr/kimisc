@@ -39,7 +39,7 @@ list_to_df <- function(list_for_df) {
 #' @name df_to_list-deprecated
 #' @keywords internal
 df_to_list <- function(df_for_list) {
-  deprecate("tibble::deframe()")
+  deprecate("tibble::deframe")
   value_cols <- which(vapply(df_for_list, is.list, logical(1L)))
   value_col <- coalesce.na(value_cols["value"], value_cols[1L])
   if (is.na(value_col)) {
