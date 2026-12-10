@@ -22,7 +22,7 @@ A data frame of the same shape as \code{x}.
 \description{
 This function takes a sample of the specified size from the rows of \code{x} using either with or without replacement.
 This function is deprecated.
-Use \code{\link[dplyr:slice_sample]{dplyr::slice_sample()}} with \code{n = size} instead.
+Use \code{dplyr::slice_sample()} with \code{n = size} instead, and \code{weight_by} in place of \code{prob}.
 }
 \details{
 This function internally calls \code{\link[=sample.int]{sample.int()}}.

@@ -19,7 +19,7 @@ Hour values larger than 24 are permitted.
 Fractions will be rounded down to the next integer.
 Non-numeric values are coerced to \code{NA} with a warning.
 This function is deprecated.
-Use \code{format(hms::hms(x))} instead.
+Use \code{format(hms::hms(floor(x)))} for a similar result.
 }
 \examples{
 seconds.to.hms(c(1, 60, 3600.5))

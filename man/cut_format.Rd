@@ -53,7 +53,7 @@ The santoku package offers a more complete tool for cutting with formatted label
 Its function \code{santoku::chop()} together with the \verb{lbl_*()} label functions,
 such as \code{santoku::lbl_intervals()} with its \code{fmt} argument,
 covers what \code{cut_format()} does and more.
-At the time of writing, santoku is not on CRAN.
+As of December 2026, santoku is not on CRAN.
 It can be installed from r-universe:
 \code{install.packages("santoku", repos = c("https://hughjonesd.r-universe.dev", getOption("repos")))}.
 }

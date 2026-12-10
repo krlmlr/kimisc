@@ -4,7 +4,7 @@
 #'   Fractions will be rounded down to the next integer.
 #'   Non-numeric values are coerced to `NA` with a warning.
 #'   This function is deprecated.
-#'   Use `format(hms::hms(x))` instead.
+#'   Use `format(hms::hms(floor(x)))` for a similar result.
 #' @param x A (vector of) numbers.
 #' @return A (vector of) character values of the same length as `x`.
 #' @seealso [base::strftime()]
@@ -17,7 +17,7 @@
 #' @name seconds.to.hms-deprecated
 #' @keywords internal
 seconds.to.hms <- function(x) {
-  deprecate("format(hms::hms(x))")
+  deprecate("format(hms::hms(floor(x)))")
   if (!is.integer(x)) {
     x <- as.integer(floor(as.numeric(x)))
   }

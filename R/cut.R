@@ -7,7 +7,7 @@
 #' Its function `santoku::chop()` together with the `lbl_*()` label functions,
 #' such as `santoku::lbl_intervals()` with its `fmt` argument,
 #' covers what `cut_format()` does and more.
-#' At the time of writing, santoku is not on CRAN.
+#' As of December 2026, santoku is not on CRAN.
 #' It can be installed from r-universe:
 #' `install.packages("santoku", repos = c("https://hughjonesd.r-universe.dev", getOption("repos")))`.
 #'
