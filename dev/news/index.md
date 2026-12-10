@@ -1,5 +1,24 @@
 # Changelog
 
+## kimisc 1.0.1.9028 (2026-12-03)
+
+### Chore
+
+- Auto-update from GitHub Actions
+  ([\#101](https://github.com/krlmlr/kimisc/issues/101)).
+
+## kimisc 1.0.1.9027 (2026-11-27)
+
+### Chore
+
+- Tidy DESCRIPTION with usethis::use_tidy_description()
+  ([\#99](https://github.com/krlmlr/kimisc/issues/99)).
+
+### Continuous integration
+
+- Sync the workflows with cynkra/cynkratemplate
+  ([\#98](https://github.com/krlmlr/kimisc/issues/98)).
+
 ## kimisc 1.0.1.9026 (2026-11-27)
 
 ### Continuous integration
@@ -314,8 +333,6 @@
 
 ## kimisc 1.0.1 (2025-11-28)
 
-CRAN release: 2025-11-29
-
 ### Chore
 
 - Remove pryr dependency, hard-deprecate
@@ -333,8 +350,6 @@ CRAN release: 2025-11-29
 
 ## kimisc 1.0.0 (2024-11-30)
 
-CRAN release: 2024-12-02
-
 ### Chore
 
 - Upkeep ([\#14](https://github.com/krlmlr/kimisc/issues/14),
@@ -344,8 +359,6 @@ CRAN release: 2024-12-02
   [\#16](https://github.com/krlmlr/kimisc/issues/16)).
 
 ## kimisc 0.4 (2017-12-17)
-
-CRAN release: 2017-12-18
 
 - Deprecate functions with better alternatives found elsewhere:
   - [`coalesce.na()`](http://krlmlr.github.io/kimisc/dev/reference/coalesce.na-deprecated.md):
@@ -374,9 +387,7 @@ CRAN release: 2017-12-18
   ([\#12](https://github.com/krlmlr/kimisc/issues/12),
   [@jimhester](https://github.com/jimhester)).
 
-## Version 0.3 (2016-02-12)
-
-CRAN release: 2016-02-14
+## kimisc 0.3 (2016-02-12)
 
 - New
   [`cut_format()`](http://krlmlr.github.io/kimisc/dev/reference/cut_format.md)
@@ -403,17 +414,13 @@ CRAN release: 2016-02-14
   lintr (static code analysis).
 - Fix CRAN checks.
 
-## Version 0.2-1 (2014-04-02)
-
-CRAN release: 2014-04-02
+## kimisc 0.2-1 (2014-04-02)
 
 - Function `ofactor` now uses `...` instead of explicit argument list
   (making it compatible to R 2.15.3 and future versions of R), and
   accepts `levels` argument (works like `factor` then)
 
-## Version 0.2 (2014-03-20)
-
-CRAN release: 2014-03-20
+## kimisc 0.2 (2014-03-20)
 
 - Cleanup for CRAN release
 

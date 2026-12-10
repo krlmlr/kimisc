@@ -22,7 +22,7 @@
 
     <a class="navbar-brand me-2" href="index.html">kimisc</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.1.9026</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.1.9028</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -52,6 +52,23 @@
 <!-- badges: start -->
 
 <p>A collection of useful functions not found anywhere else.</p>
+<div class="section level2">
+<h2 id="goals-and-non-goals">Goals and non-goals<a class="anchor" aria-label="anchor" href="#goals-and-non-goals"></a>
+</h2>
+<p>kimisc aims to:</p>
+<ul>
+<li>Collect small helpers that have nowhere else to live. That is the whole organizing principle: these functions share an author, not a subject.</li>
+<li>Keep what is still its own, as the package description says: pretty interval labels with <a href="https://krlmlr.github.io/kimisc/reference/cut_format.html" class="external-link"><code>cut_format()</code></a>, generalized lagged differences with <a href="https://krlmlr.github.io/kimisc/reference/gdiff.html" class="external-link"><code>gdiff()</code></a>, containment tests such as <a href="https://krlmlr.github.io/kimisc/reference/in.interval.lo.html" class="external-link"><code>in.interval.lo()</code></a>, and an alternative interface to <a href="https://rdrr.io/r/base/assign.html" class="external-link"><code>assign()</code></a> in <a href="https://krlmlr.github.io/kimisc/reference/export.html" class="external-link"><code>export()</code></a>.</li>
+<li>Send users on where another package has since covered the ground: a deprecated function names its replacement when called, and <code>?kimisc-deprecated</code> lists them all.</li>
+<li>Stay cheap to depend on and steady for code that already uses it: memoise and plyr are the only imports, and the package is marked stable.</li>
+</ul>
+<p>It is explicitly not trying to:</p>
+<ul>
+<li>Acquire a theme. Functions land here because they fit nowhere else, and the package has never claimed more than that.</li>
+<li>Re-implement what is now standard elsewhere. <a href="https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.html" class="external-link"><code>coalesce.na()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.html" class="external-link"><code>hms.to.seconds()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.html" class="external-link"><code>list_to_df()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/nlist-deprecated.html" class="external-link"><code>nlist()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/ofactor-deprecated.html" class="external-link"><code>ofactor()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.html" class="external-link"><code>sample.rows()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/thisfile-deprecated.html" class="external-link"><code>thisfile()</code></a>, <a href="https://krlmlr.github.io/kimisc/reference/tll-deprecated.html" class="external-link"><code>tll()</code></a> and <a href="https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.html" class="external-link"><code>vswitch()</code></a>, among others, are deprecated in favor of dplyr, hms, tibble, forcats, whereami and purrr.</li>
+<li>Keep every deprecated function callable: <a href="https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.html" class="external-link"><code>vswitch()</code></a> is hard-deprecated and raises an error.</li>
+</ul>
+</div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
