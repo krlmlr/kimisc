@@ -1,6 +1,8 @@
 # Smart named list
 
-This function is a wrapper around
+`nlist()` is deprecated, use
+[`tibble::lst()`](https://tibble.tidyverse.org/reference/lst.html)
+instead. This function is a wrapper around
 [`list()`](https://rdrr.io/r/base/list.html) that assigns names to
 unnamed arguments based on the unevaluated expression used in the call.
 
@@ -31,10 +33,16 @@ A named list.
 Other deprecated functions:
 [`coalesce.na-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/coalesce.na-deprecated.md),
 [`df_to_list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/df_to_list-deprecated.md),
+[`export-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export-deprecated.md),
+[`export.list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export.list-deprecated.md),
 [`hms.to.seconds-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/hms.to.seconds-deprecated.md),
+[`in.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.ro-deprecated.md),
 [`kimisc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/kimisc-deprecated.md),
 [`list_to_df-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/list_to_df-deprecated.md),
 [`nc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.ro-deprecated.md),
 [`ofactor-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/ofactor-deprecated.md),
 [`sample.rows-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/sample.rows-deprecated.md),
 [`seconds.to.hms-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/seconds.to.hms-deprecated.md),
@@ -53,6 +61,7 @@ a <- 1
 b <- 2
 c <- 3
 nlist(a, b, d = c)
+#> `nlist()` is deprecated, use `tibble::lst()` instead.
 #> $a
 #> [1] 1
 #> 

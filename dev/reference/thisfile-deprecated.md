@@ -1,8 +1,14 @@
 # Determines the path of the currently running script
 
-R does not store nor export the path of the currently running script.
-This is an attempt to circumvent this limitation by applying heuristics
-(such as call stack and argument inspection) that work in many cases.
+`thisfile()` is deprecated, use `whereami::thisfile()` instead.
+`thisfile_source()` is deprecated, use `whereami::thisfile_source()`
+instead. `thisfile_r()` is deprecated, use `whereami::thisfile_r()`
+instead. `thisfile_rscript()` is deprecated, use
+`whereami::thisfile_rscript()` instead. `thisfile_knit()` is deprecated,
+use `whereami::thisfile_knit()` instead. R does not store nor export the
+path of the currently running script. This is an attempt to circumvent
+this limitation by applying heuristics (such as call stack and argument
+inspection) that work in many cases.
 
 ## Usage
 
@@ -43,10 +49,16 @@ value of the parameter passed to `Rscript` is returned.
 Other deprecated functions:
 [`coalesce.na-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/coalesce.na-deprecated.md),
 [`df_to_list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/df_to_list-deprecated.md),
+[`export-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export-deprecated.md),
+[`export.list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export.list-deprecated.md),
 [`hms.to.seconds-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/hms.to.seconds-deprecated.md),
+[`in.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.ro-deprecated.md),
 [`kimisc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/kimisc-deprecated.md),
 [`list_to_df-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/list_to_df-deprecated.md),
 [`nc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.ro-deprecated.md),
 [`nlist-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nlist-deprecated.md),
 [`ofactor-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/ofactor-deprecated.md),
 [`sample.rows-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/sample.rows-deprecated.md),

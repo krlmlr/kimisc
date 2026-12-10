@@ -7,7 +7,7 @@ interval".
 ## Usage
 
 ``` r
-in.interval.ro(x, lo, hi)
+in_interval_ro(x, lo, hi)
 ```
 
 ## Arguments
@@ -30,15 +30,15 @@ A boolean vector of the same length as `x`.
 
 ## See also
 
-[`in.interval.lo()`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.lo.md),
-[`nin.interval.lo()`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.lo.md),
-[`nin.interval.ro()`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.ro.md)
+[`in_interval_lo()`](http://krlmlr.github.io/kimisc/dev/reference/in_interval_lo.md),
+[`nin_interval_lo()`](http://krlmlr.github.io/kimisc/dev/reference/nin_interval_lo.md),
+[`nin_interval_ro()`](http://krlmlr.github.io/kimisc/dev/reference/nin_interval_ro.md)
 
 ## Examples
 
 ``` r
-in.interval.ro(c(-1, 0, 1, 2), 0, 1)
+in_interval_ro(c(-1, 0, 1, 2), 0, 1)
 #> [1] FALSE  TRUE FALSE FALSE
-in.interval.ro(NA, 1, 3)
+in_interval_ro(NA, 1, 3)
 #> [1] FALSE
 ```

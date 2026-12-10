@@ -67,6 +67,15 @@ cut_format(
   Opening and closing parentheses in two variants. Default:
   `c("(", "[", ")", "]")`
 
+## Details
+
+The santoku package offers a more complete tool for cutting with
+formatted labels. Its function `santoku::chop()` together with the
+`lbl_*()` label functions, such as `santoku::lbl_intervals()` with its
+`fmt` argument, covers what `cut_format()` does and more. As of December
+2026, santoku is not on CRAN. It can be installed from r-universe:
+`install.packages("santoku", repos = c("https://hughjonesd.r-universe.dev", getOption("repos")))`.
+
 ## See also
 
 <https://stackoverflow.com/q/14456371/946850>

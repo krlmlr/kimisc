@@ -1,8 +1,10 @@
 # Replaces NA values
 
-This (vectorized) function returns the first non-`NA` argument, similar
-to the SQL function `COALESCE`. If a vector or matrix is passed as first
-argument, the remaining arguments are recycled to generate a
+`coalesce.na()` is deprecated, use
+[`dplyr::coalesce()`](https://dplyr.tidyverse.org/reference/coalesce.html)
+instead. This (vectorized) function returns the first non-`NA` argument,
+similar to the SQL function `COALESCE`. If a vector or matrix is passed
+as first argument, the remaining arguments are recycled to generate a
 vector/matrix of the same dimension, and coalescing is done element by
 element.
 
@@ -30,10 +32,16 @@ A vector of the same length as `x`.
 
 Other deprecated functions:
 [`df_to_list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/df_to_list-deprecated.md),
+[`export-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export-deprecated.md),
+[`export.list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export.list-deprecated.md),
 [`hms.to.seconds-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/hms.to.seconds-deprecated.md),
+[`in.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.ro-deprecated.md),
 [`kimisc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/kimisc-deprecated.md),
 [`list_to_df-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/list_to_df-deprecated.md),
 [`nc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.ro-deprecated.md),
 [`nlist-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nlist-deprecated.md),
 [`ofactor-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/ofactor-deprecated.md),
 [`sample.rows-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/sample.rows-deprecated.md),

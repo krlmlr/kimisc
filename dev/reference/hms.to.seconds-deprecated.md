@@ -1,6 +1,7 @@
 # Converts a time value given in H:M:S format to the number of seconds since midnight
 
-This function is very similar to `strptime` with the `%X` conversion
+`hms.to.seconds()` is deprecated, use `hms::parse_hms()` instead. This
+function is very similar to `strptime` with the `%X` conversion
 specification. Anything with three numbers between two colons is
 interpreted as a time, no consistency check is performed on the actual
 hour, minute and second values. Thus, strings like 25:15:00 and
@@ -30,9 +31,15 @@ A (vector of) integer values of the same length as `x`.
 Other deprecated functions:
 [`coalesce.na-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/coalesce.na-deprecated.md),
 [`df_to_list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/df_to_list-deprecated.md),
+[`export-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export-deprecated.md),
+[`export.list-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/export.list-deprecated.md),
+[`in.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/in.interval.ro-deprecated.md),
 [`kimisc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/kimisc-deprecated.md),
 [`list_to_df-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/list_to_df-deprecated.md),
 [`nc-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nin.interval.ro-deprecated.md),
 [`nlist-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/nlist-deprecated.md),
 [`ofactor-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/ofactor-deprecated.md),
 [`sample.rows-deprecated`](http://krlmlr.github.io/kimisc/dev/reference/sample.rows-deprecated.md),

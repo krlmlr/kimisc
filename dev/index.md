@@ -15,10 +15,7 @@ kimisc aims to:
   generalized lagged differences with
   [`gdiff()`](https://krlmlr.github.io/kimisc/reference/gdiff.html),
   containment tests such as
-  [`in.interval.lo()`](https://krlmlr.github.io/kimisc/reference/in.interval.lo.html),
-  and an alternative interface to
-  [`assign()`](https://rdrr.io/r/base/assign.html) in
-  [`export()`](https://krlmlr.github.io/kimisc/reference/export.html).
+  [`in_interval_lo()`](https://krlmlr.github.io/kimisc/reference/in_interval_lo.html).
 - Send users on where another package has since covered the ground: a
   deprecated function names its replacement when called, and
   `?kimisc-deprecated` lists them all.
@@ -32,6 +29,8 @@ It is explicitly not trying to:
   and the package has never claimed more than that.
 - Re-implement what is now standard elsewhere.
   [`coalesce.na()`](https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.html),
+  [`export()`](https://krlmlr.github.io/kimisc/reference/export-deprecated.html),
+  [`export.list()`](https://krlmlr.github.io/kimisc/reference/export.list-deprecated.html),
   [`hms.to.seconds()`](https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.html),
   [`list_to_df()`](https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.html),
   [`nlist()`](https://krlmlr.github.io/kimisc/reference/nlist-deprecated.html),
@@ -41,8 +40,8 @@ It is explicitly not trying to:
   [`tll()`](https://krlmlr.github.io/kimisc/reference/tll-deprecated.html)
   and
   [`vswitch()`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.html),
-  among others, are deprecated in favor of dplyr, hms, tibble, forcats,
-  whereami and purrr.
+  among others, are deprecated in favor of base R, dplyr, hms, tibble,
+  forcats, whereami, purrr and rlang.
 - Keep every deprecated function callable:
   [`vswitch()`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.html)
   is hard-deprecated and raises an error.
