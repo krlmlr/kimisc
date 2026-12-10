@@ -1,17 +1,17 @@
 #' @title Checks if values are outside of an interval (open on the right)
-#' @description This function checks if the values in the `x` parameter are contained in the interval [`lo`, `hi`).
+#' @description This function checks if the values in the `x` parameter are not contained in the interval [`lo`, `hi`).
 #'   `NA` values are treated as "not in the interval".
 #' @param x A vector of values.
 #'   (Lists will be coerced to a numeric vector.)
 #' @param lo Left end of the interval.
 #' @param hi Right end of the interval.
 #' @return A boolean vector of the same length as `x`.
-#' @seealso [in.interval.lo()], [in.interval.ro()], [nin.interval.lo()]
+#' @seealso [in_interval_lo()], [in_interval_ro()], [nin_interval_lo()]
 #' @examples
-#' nin.interval.ro(c(-1, 0, 1, 2), 0, 1)
-#' nin.interval.ro(NA, 1, 3)
+#' nin_interval_ro(c(-1, 0, 1, 2), 0, 1)
+#' nin_interval_ro(NA, 1, 3)
 #' @export
-nin.interval.ro <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = F))
+nin_interval_ro <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = FALSE))
 
 #' @title Checks if values are contained in an interval (open on the right)
 #' @description This function checks if the values in the `x` parameter are contained in the interval [`lo`, `hi`).
@@ -21,27 +21,27 @@ nin.interval.ro <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = F))
 #' @param lo Left end of the interval.
 #' @param hi Right end of the interval.
 #' @return A boolean vector of the same length as `x`.
-#' @seealso [in.interval.lo()], [nin.interval.lo()], [nin.interval.ro()]
+#' @seealso [in_interval_lo()], [nin_interval_lo()], [nin_interval_ro()]
 #' @examples
-#' in.interval.ro(c(-1, 0, 1, 2), 0, 1)
-#' in.interval.ro(NA, 1, 3)
+#' in_interval_ro(c(-1, 0, 1, 2), 0, 1)
+#' in_interval_ro(NA, 1, 3)
 #' @export
-in.interval.ro <- function(x, lo, hi) !nin.interval.ro(x, lo, hi)
+in_interval_ro <- function(x, lo, hi) !nin_interval_ro(x, lo, hi)
 
 #' @title Checks if values are outside of an interval (open on the left)
-#' @description This function checks if the values in the `x` parameter are contained in the interval (`lo`, `hi`].
+#' @description This function checks if the values in the `x` parameter are not contained in the interval (`lo`, `hi`].
 #'   `NA` values are treated as "not in the interval".
 #' @param x A vector of values.
 #'   (Lists will be coerced to a numeric vector.)
 #' @param lo Left end of the interval.
 #' @param hi Right end of the interval.
 #' @return A boolean vector of the same length as `x`.
-#' @seealso [in.interval.lo()], [in.interval.ro()], [nin.interval.ro()]
+#' @seealso [in_interval_lo()], [in_interval_ro()], [nin_interval_ro()]
 #' @examples
-#' nin.interval.lo(c(-1, 0, 1, 2), 0, 1)
-#' nin.interval.lo(NA, 1, 3)
+#' nin_interval_lo(c(-1, 0, 1, 2), 0, 1)
+#' nin_interval_lo(NA, 1, 3)
 #' @export
-nin.interval.lo <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = T))
+nin_interval_lo <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = TRUE))
 
 #' @title Checks if values are contained in an interval (open on the left)
 #' @description This function checks if the values in the `x` parameter are contained in the interval (`lo`, `hi`].
@@ -51,9 +51,61 @@ nin.interval.lo <- function(x, lo, hi) is.na(.bincode(x, c(lo, hi), right = T))
 #' @param lo Left end of the interval.
 #' @param hi Right end of the interval.
 #' @return A boolean vector of the same length as `x`.
-#' @seealso [in.interval.ro()], [nin.interval.lo()], [nin.interval.ro()]
+#' @seealso [in_interval_ro()], [nin_interval_lo()], [nin_interval_ro()]
 #' @examples
-#' in.interval.lo(c(-1, 0, 1, 2), 0, 1)
-#' in.interval.lo(NA, 1, 3)
+#' in_interval_lo(c(-1, 0, 1, 2), 0, 1)
+#' in_interval_lo(NA, 1, 3)
 #' @export
-in.interval.lo <- function(x, lo, hi) !nin.interval.lo(x, lo, hi)
+in_interval_lo <- function(x, lo, hi) !nin_interval_lo(x, lo, hi)
+
+#' @title Deprecated: `in.interval.lo()`
+#' @description `in.interval.lo()` is deprecated, use [in_interval_lo()] instead.
+#' @inheritParams in_interval_lo
+#' @return See [in_interval_lo()].
+#' @export
+#' @family deprecated functions
+#' @name in.interval.lo-deprecated
+#' @keywords internal
+in.interval.lo <- function(x, lo, hi) {
+  deprecate("in_interval_lo")
+  in_interval_lo(x, lo, hi)
+}
+
+#' @title Deprecated: `in.interval.ro()`
+#' @description `in.interval.ro()` is deprecated, use [in_interval_ro()] instead.
+#' @inheritParams in_interval_ro
+#' @return See [in_interval_ro()].
+#' @export
+#' @family deprecated functions
+#' @name in.interval.ro-deprecated
+#' @keywords internal
+in.interval.ro <- function(x, lo, hi) {
+  deprecate("in_interval_ro")
+  in_interval_ro(x, lo, hi)
+}
+
+#' @title Deprecated: `nin.interval.lo()`
+#' @description `nin.interval.lo()` is deprecated, use [nin_interval_lo()] instead.
+#' @inheritParams nin_interval_lo
+#' @return See [nin_interval_lo()].
+#' @export
+#' @family deprecated functions
+#' @name nin.interval.lo-deprecated
+#' @keywords internal
+nin.interval.lo <- function(x, lo, hi) {
+  deprecate("nin_interval_lo")
+  nin_interval_lo(x, lo, hi)
+}
+
+#' @title Deprecated: `nin.interval.ro()`
+#' @description `nin.interval.ro()` is deprecated, use [nin_interval_ro()] instead.
+#' @inheritParams nin_interval_ro
+#' @return See [nin_interval_ro()].
+#' @export
+#' @family deprecated functions
+#' @name nin.interval.ro-deprecated
+#' @keywords internal
+nin.interval.ro <- function(x, lo, hi) {
+  deprecate("nin_interval_ro")
+  nin_interval_ro(x, lo, hi)
+}

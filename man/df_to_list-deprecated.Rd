@@ -21,9 +21,13 @@ In a data frame with more than two columns, heuristics are applied to detect the
 Other deprecated functions:
 \code{\link{coalesce.na-deprecated}},
 \code{\link{hms.to.seconds-deprecated}},
+\code{\link{in.interval.lo-deprecated}},
+\code{\link{in.interval.ro-deprecated}},
 \code{\link{kimisc-deprecated}},
 \code{\link{list_to_df-deprecated}},
 \code{\link{nc-deprecated}},
+\code{\link{nin.interval.lo-deprecated}},
+\code{\link{nin.interval.ro-deprecated}},
 \code{\link{nlist-deprecated}},
 \code{\link{ofactor-deprecated}},
 \code{\link{sample.rows-deprecated}},

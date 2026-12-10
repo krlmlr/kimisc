@@ -14,10 +14,10 @@ reference:
     - export.list
     - export
     - gdiff
-    - in.interval.lo
-    - in.interval.ro
-    - nin.interval.lo
-    - nin.interval.ro
+    - in_interval_lo
+    - in_interval_ro
+    - nin_interval_lo
+    - nin_interval_ro
 - title: Deprecated functions
   contents:
     - kimisc-deprecated

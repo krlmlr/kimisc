@@ -32,9 +32,13 @@ coalesce.na(NA)
 Other deprecated functions:
 \code{\link{df_to_list-deprecated}},
 \code{\link{hms.to.seconds-deprecated}},
+\code{\link{in.interval.lo-deprecated}},
+\code{\link{in.interval.ro-deprecated}},
 \code{\link{kimisc-deprecated}},
 \code{\link{list_to_df-deprecated}},
 \code{\link{nc-deprecated}},
+\code{\link{nin.interval.lo-deprecated}},
+\code{\link{nin.interval.ro-deprecated}},
 \code{\link{nlist-deprecated}},
 \code{\link{ofactor-deprecated}},
 \code{\link{sample.rows-deprecated}},

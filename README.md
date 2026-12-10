@@ -23,7 +23,7 @@ kimisc aims to:
   That is the whole organizing principle: these functions share an author, not a subject.
 - Keep what is still its own, as the package description says:
   pretty interval labels with [`cut_format()`](https://krlmlr.github.io/kimisc/reference/cut_format.html), generalized lagged differences with [`gdiff()`](https://krlmlr.github.io/kimisc/reference/gdiff.html),
-  containment tests such as [`in.interval.lo()`](https://krlmlr.github.io/kimisc/reference/in.interval.lo.html), and an alternative interface to [`assign()`](https://rdrr.io/r/base/assign.html) in [`export()`](https://krlmlr.github.io/kimisc/reference/export.html).
+  containment tests such as [`in_interval_lo()`](https://krlmlr.github.io/kimisc/reference/in_interval_lo.html), and an alternative interface to [`assign()`](https://rdrr.io/r/base/assign.html) in [`export()`](https://krlmlr.github.io/kimisc/reference/export.html).
 - Send users on where another package has since covered the ground:
   a deprecated function names its replacement when called, and `?kimisc-deprecated` lists them all.
 - Stay cheap to depend on and steady for code that already uses it:
