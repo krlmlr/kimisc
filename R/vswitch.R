@@ -6,8 +6,8 @@
 #' In particular, if any of the alternatives (or the default alternative) is a vector, the result will be a list of vectors.
 #'
 #' This function is deprecated.
-#' Use [dplyr::recode_values()] to map values to new values,
-#' or [dplyr::replace_values()] to replace only some of the values.
+#' Use `dplyr::recode_values()` to map values to new values,
+#' or `dplyr::replace_values()` to replace only some of the values.
 #'
 #' @inheritParams base::switch
 #' @return The value of one of the elements of `...`,
