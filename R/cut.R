@@ -24,6 +24,10 @@
 #' @param paren `[character(4)]`\cr
 #'   Opening and closing parentheses in two variants.
 #'   Default: \code{c("(", "[", ")", "]")}
+#' @return
+#' A factor, as returned by [base::cut()].
+#' With `ordered_result = TRUE`, an ordered factor.
+#' Its levels are the formatted interval labels.
 #' @seealso [https://stackoverflow.com/q/14456371/946850]()
 #'
 #' @examples
