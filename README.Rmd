@@ -45,7 +45,7 @@ It is explicitly not trying to:
 - Acquire a theme.
   Functions land here because they fit nowhere else, and the package has never claimed more than that.
 - Re-implement what is now standard elsewhere.
-  `coalesce.na()`, `export()`, `export.list()`, `hms.to.seconds()`, `list_to_df()`, `nlist()`, `ofactor()`, `sample.rows()`, `thisfile()`, `tll()` and `vswitch()`, among others,
+  `coalesce.na()`, `export()`, `hms.to.seconds()`, `list_to_df()`, `nlist()`, `ofactor()`, `sample.rows()`, `thisfile()`, `tll()` and `vswitch()`, among others,
   are deprecated in favor of base R, dplyr, hms, tibble, forcats, whereami, purrr and rlang.
 - Keep every deprecated function callable: `vswitch()` is hard-deprecated and raises an error.
 

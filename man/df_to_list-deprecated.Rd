@@ -22,7 +22,6 @@ In a data frame with more than two columns, heuristics are applied to detect the
 Other deprecated functions:
 \code{\link{coalesce.na-deprecated}},
 \code{\link{export-deprecated}},
-\code{\link{export.list-deprecated}},
 \code{\link{hms.to.seconds-deprecated}},
 \code{\link{in.interval.lo-deprecated}},
 \code{\link{in.interval.ro-deprecated}},
