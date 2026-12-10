@@ -1,4 +1,4 @@
-#' @title Deprecated: `export.list()`
+#' @title Exports to an environment
 #' @description `export.list()` is deprecated, use `list2env(arg.list, envir = target.env)` instead.
 #'   Rename the list with [stats::setNames()] first where `arg.names` was used, or call [assign()] for each item.
 #'   This function is a wrapper around [assign()] that
@@ -28,7 +28,7 @@ export.list <- function(arg.list, arg.names = names(arg.list),
   export_impl(arg.list, arg.names, target.env)
 }
 
-#' @title Deprecated: `export()`
+#' @title Exports to an environment
 #' @description `export()` is deprecated, use `rlang::env_bind(target.env, a = a, b = b)` instead.
 #'   (Or call [assign()] or [list2env()].)
 #'   This function exports variables by their name to another environment.
