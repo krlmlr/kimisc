@@ -15,7 +15,8 @@
 
 ## Deprecations
 
-- `export()` and `export.list()` are deprecated in favor of `rlang::env_bind()` and `list2env()` (#113).
+- `export()` is deprecated in favor of `rlang::env_bind()`.
+  `export.list()` will follow in a later release, new code should use `list2env()` (#113).
 - Deprecated functions name current replacements, in their message and at the top of their help page:
   `vswitch()` points to `dplyr::recode_values()`, `tll()` to `purrr::list_transpose()`, `sample.rows()` to `dplyr::slice_sample()`, and `seconds.to.hms()` to `format(hms::hms(floor(x)))` (#109).
 
