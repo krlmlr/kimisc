@@ -29,3 +29,6 @@ authors:
 development:
   mode:
     auto
+
+news:
+  cran_dates: false

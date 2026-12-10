@@ -333,8 +333,7 @@
 - Relicense as MIT (#14, #16).
 
 
-kimisc 0.4 (2017-12-17)
-===
+# kimisc 0.4 (2017-12-17)
 
 - Deprecate functions with better alternatives found elsewhere:
     - `coalesce.na()`: `dplyr::coalesce()`
@@ -349,8 +348,7 @@ kimisc 0.4 (2017-12-17)
 - Remove call to `test_examples()` in tests (#12, @jimhester).
 
 
-Version 0.3 (2016-02-12)
-===
+# kimisc 0.3 (2016-02-12)
 
 - New `cut_format()` with ability to tweak label formatting, and more sensible defaults (#9).
     - With examples.
@@ -365,15 +363,13 @@ Version 0.3 (2016-02-12)
 - Fix CRAN checks.
 
 
-Version 0.2-1 (2014-04-02)
-===
+# kimisc 0.2-1 (2014-04-02)
 
 - Function `ofactor` now uses `...` instead of explicit argument list (making it
   compatible to R 2.15.3 and future versions of R), and accepts `levels`
   argument (works like `factor` then)
 
-Version 0.2 (2014-03-20)
-===
+# kimisc 0.2 (2014-03-20)
 
 - Cleanup for CRAN release
 
