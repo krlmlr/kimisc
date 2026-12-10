@@ -3,7 +3,7 @@
 \name{nin.interval.lo-deprecated}
 \alias{nin.interval.lo-deprecated}
 \alias{nin.interval.lo}
-\title{Deprecated: \code{nin.interval.lo()}}
+\title{Checks if values are outside of an interval (open on the left)}
 \usage{
 nin.interval.lo(x, lo, hi)
 }

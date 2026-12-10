@@ -3,7 +3,7 @@
 \name{in.interval.ro-deprecated}
 \alias{in.interval.ro-deprecated}
 \alias{in.interval.ro}
-\title{Deprecated: \code{in.interval.ro()}}
+\title{Checks if values are contained in an interval (open on the right)}
 \usage{
 in.interval.ro(x, lo, hi)
 }
