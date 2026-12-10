@@ -2,6 +2,15 @@
 #'
 #' This is an enhanced version of [base::cut()] that allows a custom formatting to be applied to the values.
 #'
+#' @details
+#' The santoku package offers a more complete tool for cutting with formatted labels.
+#' Its function `santoku::chop()` together with the `lbl_*()` label functions,
+#' such as `santoku::lbl_intervals()` with its `fmt` argument,
+#' covers what `cut_format()` does and more.
+#' At the time of writing, santoku is not on CRAN.
+#' It can be installed from r-universe:
+#' `install.packages("santoku", repos = c("https://hughjonesd.r-universe.dev", getOption("repos")))`.
+#'
 #' @inheritParams base::cut.default
 #' @param breaks  `[numeric]`\cr
 #' A vector of two or more unique cut points
