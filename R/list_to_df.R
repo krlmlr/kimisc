@@ -1,5 +1,6 @@
 #' Converts a list to a name-value data frame
 #'
+#' `list_to_df()` is deprecated, use `tibble::enframe()` instead.
 #' This function coerces its input to a list and returns a data frame with as many rows as there are list items in the input,
 #' and two columns (one for the names, one for the values).
 #' If the list is not named, the natural sequence will be used as item names.
@@ -11,7 +12,7 @@
 #' @name list_to_df-deprecated
 #' @keywords internal
 list_to_df <- function(list_for_df) {
-  deprecate("tibble::enframe")
+  deprecate("tibble::enframe", old = "list_to_df")
   list_for_df <- as.list(list_for_df)
 
   nm <- names(list_for_df)
@@ -26,6 +27,7 @@ list_to_df <- function(list_for_df) {
 
 #' Converts a name-value data frame to a named list
 #'
+#' `df_to_list()` is deprecated, use `tibble::deframe()` instead.
 #' This function converts a data frame back to a list.
 #' It is the reverse operation to [list_to_df()].
 #'
@@ -39,7 +41,7 @@ list_to_df <- function(list_for_df) {
 #' @name df_to_list-deprecated
 #' @keywords internal
 df_to_list <- function(df_for_list) {
-  deprecate("tibble::deframe")
+  deprecate("tibble::deframe", old = "df_to_list")
   value_cols <- which(vapply(df_for_list, is.list, logical(1L)))
   value_col <- coalesce.na(value_cols["value"], value_cols[1L])
   if (is.na(value_col)) {
