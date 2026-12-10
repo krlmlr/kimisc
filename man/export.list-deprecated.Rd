@@ -3,7 +3,7 @@
 \name{export.list-deprecated}
 \alias{export.list-deprecated}
 \alias{export.list}
-\title{Deprecated: \code{export.list()}}
+\title{Exports to an environment}
 \usage{
 export.list(arg.list, arg.names = names(arg.list), target.env = .GlobalEnv)
 }

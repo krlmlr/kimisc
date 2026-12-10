@@ -3,7 +3,7 @@
 \name{export-deprecated}
 \alias{export-deprecated}
 \alias{export}
-\title{Deprecated: \code{export()}}
+\title{Exports to an environment}
 \usage{
 export(..., target.env = .GlobalEnv)
 }
