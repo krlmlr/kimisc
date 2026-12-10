@@ -45,6 +45,11 @@ Default: \code{", "}}
 Opening and closing parentheses in two variants.
 Default: \code{c("(", "[", ")", "]")}}
 }
+\value{
+A factor, as returned by \code{\link[base:cut]{base::cut()}}.
+With \code{ordered_result = TRUE}, an ordered factor.
+Its levels are the formatted interval labels.
+}
 \description{
 This is an enhanced version of \code{\link[base:cut]{base::cut()}} that allows a custom formatting to be applied to the values.
 }
