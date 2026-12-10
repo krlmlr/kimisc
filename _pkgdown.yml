@@ -11,8 +11,6 @@ reference:
     Helper functions for which I don't know other implementations
   contents:
     - cut_format
-    - export.list
-    - export
     - gdiff
     - in_interval_lo
     - in_interval_ro

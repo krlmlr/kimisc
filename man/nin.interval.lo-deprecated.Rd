@@ -25,6 +25,8 @@ See \code{\link[=nin_interval_lo]{nin_interval_lo()}}.
 Other deprecated functions:
 \code{\link{coalesce.na-deprecated}},
 \code{\link{df_to_list-deprecated}},
+\code{\link{export-deprecated}},
+\code{\link{export.list-deprecated}},
 \code{\link{hms.to.seconds-deprecated}},
 \code{\link{in.interval.lo-deprecated}},
 \code{\link{in.interval.ro-deprecated}},
