@@ -10,9 +10,8 @@ on:
       # Release branches, so that the deployed site has everything README links to at submission time;
       # needs `development: mode: auto` in _pkgdown.yml, so that main's dev/ deploys keep the release site at the root
       - "release-[0-9]+.[0-9]+.[0-9]+"
-      - "release-[0-9]+.[0-9]+.[0-9]+.[0-9]+"
       - "claude/release-[0-9]+.[0-9]+.[0-9]+"
-      - "claude/release-[0-9]+.[0-9]+.[0-9]+.[0-9]+"
+      # Not four-component release branches: pkgdown's mode auto builds any four-component version into dev/
       # Not release lines such as v2.0-cyanoptera: with a development version there, each push would overwrite main's dev/ site
   workflow_dispatch:
 
