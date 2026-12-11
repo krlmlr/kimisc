@@ -1,6 +1,7 @@
 #' @title Exports to an environment
-#' @description `export.list()` is deprecated, use `list2env(arg.list, envir = target.env)` instead.
-#'   Rename the list with [stats::setNames()] first where `arg.names` was used, or call [assign()] for each item.
+#' @description New code should use `list2env(arg.list, envir = target.env)` instead of `export.list()`,
+#'   with [stats::setNames()] applied to the list first where `arg.names` was used.
+#'   `export.list()` will be deprecated in a future release.
 #'   This function is a wrapper around [assign()] that
 #'   exports the contents of a named list to an environment.
 #'   The variable names in the target environment are constructed from the names of the list items
@@ -17,14 +18,11 @@
 #' newly.created.var
 #' rm(newly.created.var)
 #' @export
-#' @family deprecated functions
-#' @name export.list-deprecated
-#' @keywords internal
+#' @name export.list
 #' @author Roland
 #' @references [https://stackoverflow.com/a/17484932/946850]()
 export.list <- function(arg.list, arg.names = names(arg.list),
                         target.env = .GlobalEnv) { # nolint
-  deprecate("list2env(arg.list, envir = target.env)", old = "export.list")
   export_impl(arg.list, arg.names, target.env)
 }
 
@@ -36,7 +34,7 @@ export.list <- function(arg.list, arg.names = names(arg.list),
 #' @param target.env The target environment.
 #'   Use the global environment by default.
 #' @return Invisible `NULL`.
-#' @seealso [list2env()], [assign()]
+#' @seealso [export.list()], [list2env()], [assign()]
 #' @examples
 #' local({
 #'   newly.created.var <- 5

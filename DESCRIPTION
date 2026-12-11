@@ -1,13 +1,14 @@
 Type: Package
 Package: kimisc
 Title: Kirill's Miscellaneous Functions
-Version: 1.0.1.9028
-Date: 2026-12-03
+Version: 1.1.0
+Date: 2026-12-11
 Authors@R: 
     person("Kirill", "Müller", , "kirill@cynkra.com", role = c("aut", "cre"))
-Description: A collection of useful functions not found anywhere else,
-    mainly for programming: Pretty intervals, generalized lagged
-    differences, and checking containment in an interval.
+Description: A small collection of helper functions for programming:
+    formatting the labels of intervals when cutting numeric data,
+    generalized lagged differences, and checking containment in a
+    half-open interval.
 License: MIT + file LICENSE
 URL: https://krlmlr.github.io/kimisc/, https://github.com/krlmlr/kimisc
 BugReports: https://github.com/krlmlr/kimisc/issues

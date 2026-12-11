@@ -6,7 +6,7 @@
 \alias{kimisc-package}
 \title{kimisc: Kirill's Miscellaneous Functions}
 \description{
-A collection of useful functions not found anywhere else, mainly for programming: Pretty intervals, generalized lagged differences, and checking containment in an interval.
+A small collection of helper functions for programming: formatting the labels of intervals when cutting numeric data, generalized lagged differences, and checking containment in a half-open interval.
 }
 \seealso{
 Useful links:

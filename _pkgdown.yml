@@ -1,4 +1,4 @@
-url: http://krlmlr.github.io/kimisc/
+url: https://krlmlr.github.io/kimisc/
 
 template:
   bootstrap: 5
@@ -11,6 +11,7 @@ reference:
     Helper functions for which I don't know other implementations
   contents:
     - cut_format
+    - export.list
     - gdiff
     - in_interval_lo
     - in_interval_ro

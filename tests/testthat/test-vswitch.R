@@ -20,10 +20,6 @@ test_that("default vector", {
   )
 })
 
-test_that("numeric", {
-  skip("NYI")
-})
-
 test_that("factor", {
   expect_error(vswitch(factor(LETTERS)), "EXPR")
 })
