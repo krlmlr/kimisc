@@ -1,12 +1,18 @@
 # Workflow derived from https://github.com/r-lib/actions/tree/v2/examples
 # Also included in R-CMD-check.yaml, this workflow only listens to pushes to branches
-# that start with "docs*" and does not need to act on pushes to the main branch.
+# that start with "docs*" or name a release, and does not need to act on pushes to the main branch.
 on:
   push:
     branches:
       - "docs*"
       # The main branch is excluded here, it is handled by the R-CMD-check workflow.
       # This workflow is only for handling pushes to designated branches.
+      # Release branches, so that the deployed site has everything README links to at submission time;
+      # needs `development: mode: auto` in _pkgdown.yml, so that main's dev/ deploys keep the release site at the root
+      - "release-[0-9]+.[0-9]+.[0-9]+"
+      - "release-[0-9]+.[0-9]+.[0-9]+.[0-9]+"
+      - "claude/release-[0-9]+.[0-9]+.[0-9]+"
+      - "v[0-9]+.[0-9]+-[a-z]+"
   workflow_dispatch:
 
 name: pkgdown
