@@ -2,7 +2,6 @@
 # The README of that repository describes what each job does and what it expects from the package.
 # It builds nothing: it uploads the tarball that a green run of R-CMD-check.yaml on the same commit built, checked and uploaded.
 # Dispatched by hand: `gh workflow run cran-submission.yaml --repo krlmlr/kimisc --ref <branch> [-f dry-run=true]`.
-# Only on krlmlr/kimisc: in a fork, the job is skipped.
 on:
   workflow_dispatch:
     inputs:
@@ -21,7 +20,6 @@ permissions: {}
 
 jobs:
   submit:
-    if: github.repository == 'krlmlr/kimisc'
     uses: krlmlr/r-release-actions/.github/workflows/cran-submission.yaml@main
     permissions:
       actions: read

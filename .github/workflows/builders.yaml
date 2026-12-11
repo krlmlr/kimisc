@@ -3,7 +3,6 @@
 # It builds nothing: it takes the tarball from a green run of R-CMD-check.yaml on the same commit.
 # Dispatched by hand, because each upload sends an email:
 # `gh workflow run builders.yaml --repo krlmlr/kimisc --ref <branch> [-f queues="R-devel R-release"]`.
-# Only on krlmlr/kimisc: in a fork, the job is skipped.
 on:
   workflow_dispatch:
     inputs:
@@ -22,7 +21,6 @@ permissions: {}
 
 jobs:
   builders:
-    if: github.repository == 'krlmlr/kimisc'
     uses: krlmlr/r-release-actions/.github/workflows/builders.yaml@main
     permissions:
       actions: read

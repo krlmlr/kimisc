@@ -1,7 +1,6 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
 ^\.gitignore$
-^README\.md$
 ^tools$
 ^appveyor\.yml$
 ^circle\.yml$
