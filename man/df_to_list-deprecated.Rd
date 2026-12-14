@@ -10,6 +10,10 @@ df_to_list(df_for_list)
 \arguments{
 \item{df_for_list}{The data frame to be converted to a list}
 }
+\value{
+A list with one item per row, taken from the value column.
+The items are named by the name column, unless the names are the positions of the items.
+}
 \description{
 \code{df_to_list()} is deprecated, use \code{tibble::deframe()} instead.
 This function converts a data frame back to a list.
