@@ -1,0 +1,74 @@
+# Exports to an environment
+
+`export()` is deprecated, use
+`rlang::env_bind(target.env, a = a, b = b)` instead. (Or call
+[`assign()`](https://rdrr.io/r/base/assign.html) or
+[`list2env()`](https://rdrr.io/r/base/list2env.html).) This function
+exports variables by their name to another environment.
+
+## Usage
+
+``` r
+export(..., target.env = .GlobalEnv)
+```
+
+## Arguments
+
+- ...:
+
+  variables to be exported.
+
+- target.env:
+
+  The target environment. Use the global environment by default.
+
+## Value
+
+Invisible `NULL`.
+
+## References
+
+<https://stackoverflow.com/a/17484932/946850>
+
+## See also
+
+[`export.list()`](https://krlmlr.github.io/kimisc/reference/export.list.md),
+[`list2env()`](https://rdrr.io/r/base/list2env.html),
+[`assign()`](https://rdrr.io/r/base/assign.html)
+
+Other deprecated functions:
+[`coalesce.na-deprecated`](https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md),
+[`df_to_list-deprecated`](https://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md),
+[`hms.to.seconds-deprecated`](https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md),
+[`in.interval.lo-deprecated`](https://krlmlr.github.io/kimisc/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](https://krlmlr.github.io/kimisc/reference/in.interval.ro-deprecated.md),
+[`kimisc-deprecated`](https://krlmlr.github.io/kimisc/reference/kimisc-deprecated.md),
+[`list_to_df-deprecated`](https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md),
+[`nc-deprecated`](https://krlmlr.github.io/kimisc/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](https://krlmlr.github.io/kimisc/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](https://krlmlr.github.io/kimisc/reference/nin.interval.ro-deprecated.md),
+[`nlist-deprecated`](https://krlmlr.github.io/kimisc/reference/nlist-deprecated.md),
+[`ofactor-deprecated`](https://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md),
+[`sample.rows-deprecated`](https://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.md),
+[`seconds.to.hms-deprecated`](https://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md),
+[`thisfile-deprecated`](https://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md),
+[`tll-deprecated`](https://krlmlr.github.io/kimisc/reference/tll-deprecated.md),
+[`vswitch-deprecated`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
+
+## Author
+
+Roland
+
+## Examples
+
+``` r
+local({
+  newly.created.var <- 5
+  export(newly.created.var)
+})
+#> `export()` is deprecated, use `rlang::env_bind(target.env, a = a, b = b)` instead.
+newly.created.var
+#> [1] 5
+rm(newly.created.var)
+#> Warning: object 'newly.created.var' not found
+```

@@ -7,15 +7,15 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/krlmlr/kimisc/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/krlmlr/kimisc/blob/release-1.1.0/DESCRIPTION)
 
-Müller K (2025). *kimisc: Kirill's Miscellaneous Functions*. R package
-version 1.0.1, <https://krlmlr.github.io/kimisc/>.
+Müller K (2026). *kimisc: Kirill's Miscellaneous Functions*. R package
+version 1.1.0, <https://krlmlr.github.io/kimisc/>.
 
     @Manual{,
       title = {kimisc: Kirill's Miscellaneous Functions},
       author = {Kirill Müller},
-      year = {2025},
-      note = {R package version 1.0.1},
+      year = {2026},
+      note = {R package version 1.1.0},
       url = {https://krlmlr.github.io/kimisc/},
     }

@@ -1,6 +1,10 @@
 # Exports to an environment
 
-This function is a wrapper around
+New code should use `list2env(arg.list, envir = target.env)` instead of
+`export.list()`, with
+[`stats::setNames()`](https://rdrr.io/r/stats/setNames.html) applied to
+the list first where `arg.names` was used. `export.list()` will be
+deprecated in a future release. This function is a wrapper around
 [`assign()`](https://rdrr.io/r/base/assign.html) that exports the
 contents of a named list to an environment. The variable names in the
 target environment are constructed from the names of the list items or
@@ -37,7 +41,7 @@ Invisible `NULL`.
 
 ## See also
 
-[`export()`](http://krlmlr.github.io/kimisc/reference/export.md),
+[`list2env()`](https://rdrr.io/r/base/list2env.html),
 [`assign()`](https://rdrr.io/r/base/assign.html)
 
 ## Author

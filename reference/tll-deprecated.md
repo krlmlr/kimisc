@@ -1,8 +1,11 @@
 # Transposes a list of lists
 
-The argument is assumed to be a list of \\n\\ (named) lists with length
-\\m\\ each. It is converted to a (named) list of \\m\\ elements with
-length \\n\\ each.
+`tll()` is deprecated, use
+[`purrr::list_transpose()`](https://purrr.tidyverse.org/reference/list_transpose.html)
+instead. Call it as `purrr::list_transpose(l, simplify = FALSE)` to
+obtain the same list-of-lists result. The argument is assumed to be a
+list of \\n\\ (named) lists with length \\m\\ each. It is converted to a
+(named) list of \\m\\ elements with length \\n\\ each.
 
 ## Usage
 
@@ -25,24 +28,29 @@ A list of lists corresponding to a transposition of the argument.
 [`base::t()`](https://rdrr.io/r/base/t.html)
 
 Other deprecated functions:
-[`coalesce.na-deprecated`](http://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md),
-[`df_to_list-deprecated`](http://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md),
-[`hms.to.seconds-deprecated`](http://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md),
-[`kimisc-deprecated`](http://krlmlr.github.io/kimisc/reference/kimisc-deprecated.md),
-[`list_to_df-deprecated`](http://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md),
-[`nc-deprecated`](http://krlmlr.github.io/kimisc/reference/nc-deprecated.md),
-[`nlist-deprecated`](http://krlmlr.github.io/kimisc/reference/nlist-deprecated.md),
-[`ofactor-deprecated`](http://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md),
-[`sample.rows-deprecated`](http://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.md),
-[`seconds.to.hms-deprecated`](http://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md),
-[`thisfile-deprecated`](http://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md),
-[`vswitch-deprecated`](http://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
+[`coalesce.na-deprecated`](https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md),
+[`df_to_list-deprecated`](https://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md),
+[`export-deprecated`](https://krlmlr.github.io/kimisc/reference/export-deprecated.md),
+[`hms.to.seconds-deprecated`](https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md),
+[`in.interval.lo-deprecated`](https://krlmlr.github.io/kimisc/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](https://krlmlr.github.io/kimisc/reference/in.interval.ro-deprecated.md),
+[`kimisc-deprecated`](https://krlmlr.github.io/kimisc/reference/kimisc-deprecated.md),
+[`list_to_df-deprecated`](https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md),
+[`nc-deprecated`](https://krlmlr.github.io/kimisc/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](https://krlmlr.github.io/kimisc/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](https://krlmlr.github.io/kimisc/reference/nin.interval.ro-deprecated.md),
+[`nlist-deprecated`](https://krlmlr.github.io/kimisc/reference/nlist-deprecated.md),
+[`ofactor-deprecated`](https://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md),
+[`sample.rows-deprecated`](https://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.md),
+[`seconds.to.hms-deprecated`](https://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md),
+[`thisfile-deprecated`](https://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md),
+[`vswitch-deprecated`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
 
 ## Examples
 
 ``` r
 tll(list(list(1, 2), list(3, 4)))
-#> `tll()` is deprecated, use `purrr::transpose()` instead.
+#> `tll()` is deprecated, use `purrr::list_transpose()` instead.
 #> [[1]]
 #> [[1]][[1]]
 #> [1] 1

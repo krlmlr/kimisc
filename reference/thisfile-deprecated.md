@@ -1,8 +1,14 @@
 # Determines the path of the currently running script
 
-R does not store nor export the path of the currently running script.
-This is an attempt to circumvent this limitation by applying heuristics
-(such as call stack and argument inspection) that work in many cases.
+`thisfile()` is deprecated, use `whereami::thisfile()` instead.
+`thisfile_source()` is deprecated, use `whereami::thisfile_source()`
+instead. `thisfile_r()` is deprecated, use `whereami::thisfile_r()`
+instead. `thisfile_rscript()` is deprecated, use
+`whereami::thisfile_rscript()` instead. `thisfile_knit()` is deprecated,
+use `whereami::thisfile_knit()` instead. R does not store nor export the
+path of the currently running script. This is an attempt to circumvent
+this limitation by applying heuristics (such as call stack and argument
+inspection) that work in many cases.
 
 ## Usage
 
@@ -41,18 +47,23 @@ value of the parameter passed to `Rscript` is returned.
 [`base::getwd()`](https://rdrr.io/r/base/getwd.html)
 
 Other deprecated functions:
-[`coalesce.na-deprecated`](http://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md),
-[`df_to_list-deprecated`](http://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md),
-[`hms.to.seconds-deprecated`](http://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md),
-[`kimisc-deprecated`](http://krlmlr.github.io/kimisc/reference/kimisc-deprecated.md),
-[`list_to_df-deprecated`](http://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md),
-[`nc-deprecated`](http://krlmlr.github.io/kimisc/reference/nc-deprecated.md),
-[`nlist-deprecated`](http://krlmlr.github.io/kimisc/reference/nlist-deprecated.md),
-[`ofactor-deprecated`](http://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md),
-[`sample.rows-deprecated`](http://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.md),
-[`seconds.to.hms-deprecated`](http://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md),
-[`tll-deprecated`](http://krlmlr.github.io/kimisc/reference/tll-deprecated.md),
-[`vswitch-deprecated`](http://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
+[`coalesce.na-deprecated`](https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md),
+[`df_to_list-deprecated`](https://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md),
+[`export-deprecated`](https://krlmlr.github.io/kimisc/reference/export-deprecated.md),
+[`hms.to.seconds-deprecated`](https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md),
+[`in.interval.lo-deprecated`](https://krlmlr.github.io/kimisc/reference/in.interval.lo-deprecated.md),
+[`in.interval.ro-deprecated`](https://krlmlr.github.io/kimisc/reference/in.interval.ro-deprecated.md),
+[`kimisc-deprecated`](https://krlmlr.github.io/kimisc/reference/kimisc-deprecated.md),
+[`list_to_df-deprecated`](https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md),
+[`nc-deprecated`](https://krlmlr.github.io/kimisc/reference/nc-deprecated.md),
+[`nin.interval.lo-deprecated`](https://krlmlr.github.io/kimisc/reference/nin.interval.lo-deprecated.md),
+[`nin.interval.ro-deprecated`](https://krlmlr.github.io/kimisc/reference/nin.interval.ro-deprecated.md),
+[`nlist-deprecated`](https://krlmlr.github.io/kimisc/reference/nlist-deprecated.md),
+[`ofactor-deprecated`](https://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md),
+[`sample.rows-deprecated`](https://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.md),
+[`seconds.to.hms-deprecated`](https://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md),
+[`tll-deprecated`](https://krlmlr.github.io/kimisc/reference/tll-deprecated.md),
+[`vswitch-deprecated`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
 
 ## Author
 

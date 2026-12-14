@@ -1,25 +1,91 @@
 # Changelog
 
+## kimisc 1.1.0 (2026-12-14)
+
+### Features
+
+- New
+  [`in_interval_lo()`](https://krlmlr.github.io/kimisc/reference/in_interval_lo.md),
+  [`in_interval_ro()`](https://krlmlr.github.io/kimisc/reference/in_interval_ro.md),
+  [`nin_interval_lo()`](https://krlmlr.github.io/kimisc/reference/nin_interval_lo.md)
+  and
+  [`nin_interval_ro()`](https://krlmlr.github.io/kimisc/reference/nin_interval_ro.md)
+  test whether values lie inside or outside of a half-open interval,
+  replacing the dotted variants
+  ([\#111](https://github.com/krlmlr/kimisc/issues/111)).
+
+  ``` r
+
+  in_interval_lo(c(0, 0.5, 1), 0, 1)
+  #> [1] FALSE  TRUE  TRUE
+  in_interval_ro(c(0, 0.5, 1), 0, 1)
+  #> [1]  TRUE  TRUE FALSE
+  ```
+
+### Deprecations
+
+- [`export()`](https://krlmlr.github.io/kimisc/reference/export-deprecated.md)
+  is deprecated in favor of
+  [`rlang::env_bind()`](https://rlang.r-lib.org/reference/env_bind.html).
+  [`export.list()`](https://krlmlr.github.io/kimisc/reference/export.list.md)
+  will follow in a later release; until then, new code should use
+  [`list2env()`](https://rdrr.io/r/base/list2env.html)
+  ([\#113](https://github.com/krlmlr/kimisc/issues/113)).
+- Deprecated functions name current replacements, in their message and
+  at the top of their help page:
+  [`vswitch()`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
+  points to
+  [`dplyr::recode_values()`](https://dplyr.tidyverse.org/reference/recode-and-replace-values.html),
+  [`tll()`](https://krlmlr.github.io/kimisc/reference/tll-deprecated.md)
+  to
+  [`purrr::list_transpose()`](https://purrr.tidyverse.org/reference/list_transpose.html),
+  [`sample.rows()`](https://krlmlr.github.io/kimisc/reference/sample.rows-deprecated.md)
+  to
+  [`dplyr::slice_sample()`](https://dplyr.tidyverse.org/reference/slice.html),
+  and
+  [`seconds.to.hms()`](https://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md)
+  to `format(hms::hms(floor(x)))`
+  ([\#109](https://github.com/krlmlr/kimisc/issues/109)).
+
+### Bug fixes
+
+- `export(a, target.env = env)` works instead of failing with an error
+  whenever `target.env` is given
+  ([\#113](https://github.com/krlmlr/kimisc/issues/113)).
+- The deprecation message names the deprecated function also when it is
+  called through [`lapply()`](https://rdrr.io/r/base/lapply.html) or
+  [`do.call()`](https://rdrr.io/r/base/do.call.html), and no longer
+  doubles the parentheses after the replacement
+  ([\#109](https://github.com/krlmlr/kimisc/issues/109)).
+
+### Documentation
+
+- The help page of
+  [`cut_format()`](https://krlmlr.github.io/kimisc/reference/cut_format.md)
+  points to the santoku package as a more complete tool for cutting with
+  formatted labels
+  ([\#110](https://github.com/krlmlr/kimisc/issues/110)).
+- The README states the goals and non-goals of the package
+  ([\#87](https://github.com/krlmlr/kimisc/issues/87)).
+
 ## kimisc 1.0.1 (2025-11-28)
 
 ### Chore
 
 - Remove pryr dependency, hard-deprecate
-  [`vswitch()`](http://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
+  [`vswitch()`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md)
   ([\#37](https://github.com/krlmlr/kimisc/issues/37),
   [\#38](https://github.com/krlmlr/kimisc/issues/38)).
 
 ### Documentation
 
 - Update
-  [`thisfile()`](http://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md)
+  [`thisfile()`](https://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md)
   deprecation to point to the whereami package
   ([\#10](https://github.com/krlmlr/kimisc/issues/10),
   [\#41](https://github.com/krlmlr/kimisc/issues/41)).
 
 ## kimisc 1.0.0 (2024-11-30)
-
-CRAN release: 2024-12-02
 
 ### Chore
 
@@ -31,57 +97,53 @@ CRAN release: 2024-12-02
 
 ## kimisc 0.4 (2017-12-17)
 
-CRAN release: 2017-12-18
-
 - Deprecate functions with better alternatives found elsewhere:
-  - [`coalesce.na()`](http://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md):
+  - [`coalesce.na()`](https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.md):
     [`dplyr::coalesce()`](https://dplyr.tidyverse.org/reference/coalesce.html)
-  - [`hms.to.seconds()`](http://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md)
+  - [`hms.to.seconds()`](https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.md)
     and
-    [`seconds.to.hms()`](http://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md):
+    [`seconds.to.hms()`](https://krlmlr.github.io/kimisc/reference/seconds.to.hms-deprecated.md):
     the hms package
   - `list.to.df()`, `df.to.list()`,
-    [`nlist()`](http://krlmlr.github.io/kimisc/reference/nlist-deprecated.md)
+    [`nlist()`](https://krlmlr.github.io/kimisc/reference/nlist-deprecated.md)
     and
-    [`nc()`](http://krlmlr.github.io/kimisc/reference/nc-deprecated.md):
+    [`nc()`](https://krlmlr.github.io/kimisc/reference/nc-deprecated.md):
     the tibble package
-  - [`ofactor()`](http://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md):
+  - [`ofactor()`](https://krlmlr.github.io/kimisc/reference/ofactor-deprecated.md):
     `forcats::fct_inorder()`
   - `sample.data.frame()`:
     [`dplyr::sample_n()`](https://dplyr.tidyverse.org/reference/sample_n.html)
-  - [`thisfile()`](http://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md)
+  - [`thisfile()`](https://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md)
     and others: the rprojroot package
-  - [`tll()`](http://krlmlr.github.io/kimisc/reference/tll-deprecated.md):
+  - [`tll()`](https://krlmlr.github.io/kimisc/reference/tll-deprecated.md):
     [`purrr::transpose()`](https://purrr.tidyverse.org/reference/transpose.html)
-  - [`vswitch()`](http://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md):
+  - [`vswitch()`](https://krlmlr.github.io/kimisc/reference/vswitch-deprecated.md):
     [`dplyr::recode()`](https://dplyr.tidyverse.org/reference/recode.html)
 - Unexported `setMissingNames()`
 - Remove call to `test_examples()` in tests
   ([\#12](https://github.com/krlmlr/kimisc/issues/12),
   [@jimhester](https://github.com/jimhester)).
 
-## Version 0.3 (2016-02-12)
-
-CRAN release: 2016-02-14
+## kimisc 0.3 (2016-02-12)
 
 - New
-  [`cut_format()`](http://krlmlr.github.io/kimisc/reference/cut_format.md)
+  [`cut_format()`](https://krlmlr.github.io/kimisc/reference/cut_format.md)
   with ability to tweak label formatting, and more sensible defaults
   ([\#9](https://github.com/krlmlr/kimisc/issues/9)).
   - With examples.
   - Throws an error if `breaks` is an atomic value.
 - New
-  [`list_to_df()`](http://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md)
+  [`list_to_df()`](https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.md)
   and
-  [`df_to_list()`](http://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md).
+  [`df_to_list()`](https://krlmlr.github.io/kimisc/reference/df_to_list-deprecated.md).
 - New vectorized switch function `vswitch`.
 - Export all helper functions used by
-  [`thisfile()`](http://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md).
-- [`gdiff()`](http://krlmlr.github.io/kimisc/reference/gdiff.md) does
+  [`thisfile()`](https://krlmlr.github.io/kimisc/reference/thisfile-deprecated.md).
+- [`gdiff()`](https://krlmlr.github.io/kimisc/reference/gdiff.md) does
   not attempt to maintain class information, the called function is
   supposed to do this.
-- [`gdiff()`](http://krlmlr.github.io/kimisc/reference/gdiff.md) accepts
-  a factor as input.
+- [`gdiff()`](https://krlmlr.github.io/kimisc/reference/gdiff.md)
+  accepts a factor as input.
 - Determine knitr input via
   [`knitr::current_input()`](https://rdrr.io/pkg/knitr/man/current_input.html)
   ([\#6](https://github.com/krlmlr/kimisc/issues/6)).
@@ -89,17 +151,13 @@ CRAN release: 2016-02-14
   lintr (static code analysis).
 - Fix CRAN checks.
 
-## Version 0.2-1 (2014-04-02)
-
-CRAN release: 2014-04-02
+## kimisc 0.2-1 (2014-04-02)
 
 - Function `ofactor` now uses `...` instead of explicit argument list
   (making it compatible to R 2.15.3 and future versions of R), and
   accepts `levels` argument (works like `factor` then)
 
-## Version 0.2 (2014-03-20)
-
-CRAN release: 2014-03-20
+## kimisc 0.2 (2014-03-20)
 
 - Cleanup for CRAN release
 

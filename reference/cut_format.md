@@ -67,6 +67,22 @@ cut_format(
   Opening and closing parentheses in two variants. Default:
   `c("(", "[", ")", "]")`
 
+## Value
+
+A factor, as returned by
+[`base::cut()`](https://rdrr.io/r/base/cut.html). With
+`ordered_result = TRUE`, an ordered factor. Its levels are the formatted
+interval labels.
+
+## Details
+
+The santoku package offers a more complete tool for cutting with
+formatted labels. Its function `santoku::chop()` together with the
+`lbl_*()` label functions, such as `santoku::lbl_intervals()` with its
+`fmt` argument, covers what `cut_format()` does and more. As of December
+2026, santoku is not on CRAN. It can be installed from r-universe:
+`install.packages("santoku", repos = c("https://hughjonesd.r-universe.dev", getOption("repos")))`.
+
 ## See also
 
 <https://stackoverflow.com/q/14456371/946850>
@@ -75,11 +91,11 @@ cut_format(
 
 ``` r
 cut_format(runif(10), seq(0, 1, by = 0.25), format_fun = function(x) paste(x * 100, "%"))
-#>  [1] (0 %, 25 %]   (25 %, 50 %]  (25 %, 50 %]  (25 %, 50 %]  (50 %, 75 %] 
-#>  [6] (75 %, 100 %] (75 %, 100 %] (0 %, 25 %]   (0 %, 25 %]   (25 %, 50 %] 
+#>  [1] (0 %, 25 %]   (75 %, 100 %] (50 %, 75 %]  (0 %, 25 %]   (0 %, 25 %]  
+#>  [6] (25 %, 50 %]  (25 %, 50 %]  (25 %, 50 %]  (50 %, 75 %]  (75 %, 100 %]
 #> Levels: (0 %, 25 %] (25 %, 50 %] (50 %, 75 %] (75 %, 100 %]
 cut_format(runif(10), seq(0, 1, by = 0.25), paren = c("<", "{", ">", "}"))
-#>  [1] <0.25, 0.50} <0.00, 0.25} <0.25, 0.50} <0.00, 0.25} <0.25, 0.50}
-#>  [6] <0.75, 1.00} <0.25, 0.50} <0.50, 0.75} <0.50, 0.75} <0.00, 0.25}
+#>  [1] <0.75, 1.00} <0.00, 0.25} <0.00, 0.25} <0.25, 0.50} <0.25, 0.50}
+#>  [6] <0.00, 0.25} <0.25, 0.50} <0.00, 0.25} <0.25, 0.50} <0.75, 1.00}
 #> Levels: <0.00, 0.25} <0.25, 0.50} <0.50, 0.75} <0.75, 1.00}
 ```
