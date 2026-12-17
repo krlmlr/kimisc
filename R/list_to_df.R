@@ -7,6 +7,10 @@
 #'
 #' @param list_for_df The object to be converted to a data frame
 #'
+#' @return A data frame with one row per list item and two columns.
+#'   The column `name` holds the names of the items, or their positions as integers if the list is not named.
+#'   The list column `value` holds the items.
+#'
 #' @export
 #' @family deprecated functions
 #' @name list_to_df-deprecated
@@ -34,6 +38,9 @@ list_to_df <- function(list_for_df) {
 #' In a data frame with more than two columns, heuristics are applied to detect the name and value column.
 #'
 #' @param df_for_list The data frame to be converted to a list
+#'
+#' @return A list with one item per row, taken from the value column.
+#'   The items are named by the name column, unless the names are the positions of the items.
 #'
 #' @export
 #' @importFrom stats setNames

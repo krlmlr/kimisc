@@ -33,12 +33,11 @@ rm(newly.created.var)
 \url{https://stackoverflow.com/a/17484932/946850}
 }
 \seealso{
-\code{\link[=list2env]{list2env()}}, \code{\link[=assign]{assign()}}
+\code{\link[=export.list]{export.list()}}, \code{\link[=list2env]{list2env()}}, \code{\link[=assign]{assign()}}
 
 Other deprecated functions:
 \code{\link{coalesce.na-deprecated}},
 \code{\link{df_to_list-deprecated}},
-\code{\link{export.list-deprecated}},
 \code{\link{hms.to.seconds-deprecated}},
 \code{\link{in.interval.lo-deprecated}},
 \code{\link{in.interval.ro-deprecated}},
