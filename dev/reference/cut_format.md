@@ -67,6 +67,13 @@ cut_format(
   Opening and closing parentheses in two variants. Default:
   `c("(", "[", ")", "]")`
 
+## Value
+
+A factor, as returned by
+[`base::cut()`](https://rdrr.io/r/base/cut.html). With
+`ordered_result = TRUE`, an ordered factor. Its levels are the formatted
+interval labels.
+
 ## Details
 
 The santoku package offers a more complete tool for cutting with

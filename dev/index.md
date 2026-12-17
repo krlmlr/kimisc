@@ -14,8 +14,10 @@ kimisc aims to:
   [`cut_format()`](https://krlmlr.github.io/kimisc/reference/cut_format.html),
   generalized lagged differences with
   [`gdiff()`](https://krlmlr.github.io/kimisc/reference/gdiff.html),
-  containment tests such as
-  [`in_interval_lo()`](https://krlmlr.github.io/kimisc/reference/in_interval_lo.html).
+  containment tests for half-open intervals with
+  [`in_interval_lo()`](https://krlmlr.github.io/kimisc/reference/in_interval_lo.html)
+  and
+  [`in_interval_ro()`](https://krlmlr.github.io/kimisc/reference/in_interval_ro.html).
 - Send users on where another package has since covered the ground: a
   deprecated function names its replacement when called, and
   `?kimisc-deprecated` lists them all.
@@ -30,7 +32,6 @@ It is explicitly not trying to:
 - Re-implement what is now standard elsewhere.
   [`coalesce.na()`](https://krlmlr.github.io/kimisc/reference/coalesce.na-deprecated.html),
   [`export()`](https://krlmlr.github.io/kimisc/reference/export-deprecated.html),
-  [`export.list()`](https://krlmlr.github.io/kimisc/reference/export.list-deprecated.html),
   [`hms.to.seconds()`](https://krlmlr.github.io/kimisc/reference/hms.to.seconds-deprecated.html),
   [`list_to_df()`](https://krlmlr.github.io/kimisc/reference/list_to_df-deprecated.html),
   [`nlist()`](https://krlmlr.github.io/kimisc/reference/nlist-deprecated.html),

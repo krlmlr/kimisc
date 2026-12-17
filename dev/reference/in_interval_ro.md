@@ -30,9 +30,9 @@ A boolean vector of the same length as `x`.
 
 ## See also
 
-[`in_interval_lo()`](http://krlmlr.github.io/kimisc/dev/reference/in_interval_lo.md),
-[`nin_interval_lo()`](http://krlmlr.github.io/kimisc/dev/reference/nin_interval_lo.md),
-[`nin_interval_ro()`](http://krlmlr.github.io/kimisc/dev/reference/nin_interval_ro.md)
+[`in_interval_lo()`](https://krlmlr.github.io/kimisc/dev/reference/in_interval_lo.md),
+[`nin_interval_lo()`](https://krlmlr.github.io/kimisc/dev/reference/nin_interval_lo.md),
+[`nin_interval_ro()`](https://krlmlr.github.io/kimisc/dev/reference/nin_interval_ro.md)
 
 ## Examples
 
