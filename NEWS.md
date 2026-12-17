@@ -1,5 +1,9 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# kimisc (development version)
+
+Changes since v1.1.0: <https://github.com/krlmlr/kimisc/compare/v1.1.0...main>
+
 # kimisc 1.1.0 (2026-12-14)
 
 ## Features
